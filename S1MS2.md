@@ -10,18 +10,18 @@
 | Friend Maker     |             |          1  |
 
 
-## 2. Interview Structure & Summary 
+## 2&3. Interview Structure & Summary 
 
 ### Interview Table (Team of 6)
 
-| Member        | Full Interview Link | Summary Link | Problem|
-|---------------|---------------------|--------------| ------ |
-| Juan Camilo Beltran      |                     |              | Sports Events |
-| Member 2      |                     |              ||
-| Member 3      |                     |              ||
-| Member 4      |                     |              ||
-| Member 5      |                     |              ||
-| Member 6      |                     |              ||
+| Interview Index | Member        | Full Interview Link | Summary Link | Problem|
+|----|---------------|---------------------|--------------| ------ |
+|1| Juan Camilo Beltran      |                     |              | Sports Events |
+| 2|Member 2      |                     |              ||
+|3| Member 3      |                     |              ||
+|4| Member 4      |                     |              ||
+|5| Member 5      |                     |              ||
+|6| Member 6      |                     |              ||
 
 
 ## 4. Situations
