@@ -5,7 +5,7 @@
 | Problem       | Description | # Interviews |
 |---------------|-------------|------------|
 | Sports Events    |             |      3      |
-| Finance Helper     |             |     1       |
+| Finance Helper     | Its an app focused in helping people organize their finances. It does this by showing graphics of the person's spending habits, in order to help them organize themselves and structure their spending. |     1       |
 | Event Finder     |             |        1    |
 | Friend Maker     |             |          1  |
 
