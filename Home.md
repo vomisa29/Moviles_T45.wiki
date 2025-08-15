@@ -6,10 +6,10 @@
 
 | Sprint   | Page |
 | -------- | ------- |
-| S1 |   |
-| S2 | -   |
-| S3 | -   |
-| S4 | -   |
+| S1 | [[Sprint 1]]  |
+| S2 | [[Sprint 2]]  |
+| S3 | [[Sprint 3]]  |
+| S4 | [[Sprint 4]]   |
 
 ## Members
 
