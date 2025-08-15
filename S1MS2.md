@@ -26,7 +26,59 @@
 
 ## 4. Situations
 
----
+### Interview 1
+
+| Situation     | What? | How? | Why? | Who? |
+|---------------|-------|------|------|------|
+| Situation 1   |       |      |      |      |
+| Situation 2   |       |      |      |      |
+| Situation 3   |       |      |      |      |
+| Situation 4   |       |      |      |      |
+
+### Interview 2
+
+| Situation     | What? | How? | Why? | Who? |
+|---------------|-------|------|------|------|
+| Situation 1   |       |      |      |      |
+| Situation 2   |       |      |      |      |
+| Situation 3   |       |      |      |      |
+| Situation 4   |       |      |      |      |
+
+### Interview 3
+
+| Situation     | What? | How? | Why? | Who? |
+|---------------|-------|------|------|------|
+| Situation 1   |       |      |      |      |
+| Situation 2   |       |      |      |      |
+| Situation 3   |       |      |      |      |
+| Situation 4   |       |      |      |      |
+
+### Interview 4
+
+| Situation     | What? | How? | Why? | Who? |
+|---------------|-------|------|------|------|
+| Situation 1   |       |      |      |      |
+| Situation 2   |       |      |      |      |
+| Situation 3   |       |      |      |      |
+| Situation 4   |       |      |      |      |
+
+### Interview 5
+
+| Situation     | What? | How? | Why? | Who? |
+|---------------|-------|------|------|------|
+| Situation 1   |       |      |      |      |
+| Situation 2   |       |      |      |      |
+| Situation 3   |       |      |      |      |
+| Situation 4   |       |      |      |      |
+
+### Interview 6
+
+| Situation     | What? | How? | Why? | Who? |
+|---------------|-------|------|------|------|
+| Situation 1   |       |      |      |      |
+| Situation 2   |       |      |      |      |
+| Situation 3   |       |      |      |      |
+| Situation 4   |       |      |      |      |
 
 ## 5. Journey Maps
 
