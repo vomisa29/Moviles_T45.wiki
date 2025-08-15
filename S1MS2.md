@@ -12,7 +12,7 @@
 
 ## 2. Interview Structure & Summary 
 
-### Interview Table (Team of 6)
+### Interview Table 
 
 | Interview Index | Member        | Full Interview Link | Summary Link | Problem|
 |----|---------------|---------------------|--------------| ------ |
