@@ -16,7 +16,7 @@
 
 | Interview Index | Member        | Full Interview Link | Summary Link | Problem|
 |----|---------------|---------------------|--------------| ------ |
-|1| Juan Camilo Beltran      |                    |              | Sports Events |
+|1| Juan Camilo Beltran      |         [Sports Interview](https://uniandes-my.sharepoint.com/:v:/g/personal/jc_beltrang1_uniandes_edu_co/EVwPea_5SCVDk-WCho244TwBvzmhLynWzg6kSal3ZdhfWg?e=wPOsfs)           |              | Sports Events |
 |2| Pablo Méndez Morales     |                     |              | Finance Helper |
 |3| Juan Camilo Ibáñez      | [Sports Interview](https://github.com/user-attachments/assets/60fe8df2-3eee-4091-98be-072435ca9c84) |              | Sports Events |
 |4| Member 4      |                     |              ||
