@@ -5,7 +5,7 @@
 ## Members
 
 | Name | GitHub User | Platform |
-| -------- | ------- |
+| -------- | ------- | ------ |
 | Juan Camilo Beltrán | Juancabel   | Flutter |
 | Danna Lucia Castillo | dalu09   ||
 | Juan Pablo Méndez | Vomisa29  ||
