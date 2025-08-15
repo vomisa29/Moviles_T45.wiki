@@ -9,7 +9,7 @@
 | Juan Camilo Beltrán | Juancabel   | Flutter |
 | Danna Lucia Castillo | dalu09   ||
 | Juan Pablo Méndez | Vomisa29  ||
-| Santiago  | -   ||
+| David Santiago Gomez | Santigogo   | Flutter |
 | Juan Camilo Ibáñez| Juancibanez | Kotlin|
 | Juan David Valencia | Juanvalencia112 | Kotlin |
 
