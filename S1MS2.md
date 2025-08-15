@@ -4,7 +4,7 @@
 
 | Problem       | Description | # Interviews |
 |---------------|-------------|------------|
-| Sports Events    |             |      3      |
+| Sports Events    | A lot of practitioners of sports find it difficult to gather a complete group of leveled/on-pared people willing to play a match in certain time slots and places. |      3      |
 | Finance Helper     | The problem is that many people lack a clear understanding of their spending habits, making it hard to stay organized and manage their finances effectively. |     1       |
 | Event Finder     |             |        1    |
 | Friend Maker     | Many university students find it difficult to make new friends, especially in their first semesters, as large class sizes, unfamiliar environments, cultural differences, and shyness make it harder to connect with others.|          1  |
