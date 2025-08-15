@@ -16,7 +16,7 @@
 
 | Member        | Full Interview Link | Summary Link | Problem|
 |---------------|---------------------|--------------| ------ |
-| Member 1      |                     |              ||
+| Juan Camilo Beltran      |                     |              | Sports Events |
 | Member 2      |                     |              ||
 | Member 3      |                     |              ||
 | Member 4      |                     |              ||
