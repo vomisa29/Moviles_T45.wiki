@@ -10,8 +10,8 @@
 | Danna Lucia Castillo | dalu09   ||
 | Juan Pablo Méndez | Vomisa29  ||
 | Santiago  | -   ||
-| Juan Camilo   | - ||
-| Juan David | - ||
+| Juan Camilo Ibáñez| Juancibanez | Kotlin|
+| Juan David Valencia | Juanvalencia112 | Kotlin |
 
 ## Sprints 
 
