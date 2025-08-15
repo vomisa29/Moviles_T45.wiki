@@ -2,7 +2,13 @@
 
 ## 1. Selected Problems
 
----
+| Problem       | Description | # Interviews |
+|---------------|-------------|------------|
+| Sports Events    |             |      3      |
+| Finance Helper     |             |     1       |
+| Event Finder     |             |        1    |
+| Friend Maker     |             |          1  |
+
 
 ## 2. Interview Structure & Summary 
 
