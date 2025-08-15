@@ -17,8 +17,8 @@
 | Interview Index | Member        | Full Interview Link | Summary Link | Problem|
 |----|---------------|---------------------|--------------| ------ |
 |1| Juan Camilo Beltran      |                     |              | Sports Events |
-| 2|Pablo Méndez Morales     |                     |              | Finance Helper |
-|3| Juan Camilo Ibáñez      |                     |              | Sports Events |
+|2| Pablo Méndez Morales     |                     |              | Finance Helper |
+|3| Juan Camilo Ibáñez      | [Sports Interview](https://github.com/user-attachments/assets/60fe8df2-3eee-4091-98be-072435ca9c84) |              | Sports Events |
 |4| Member 4      |                     |              ||
 |5| Member 5      |                     |              ||
 |6| Member 6      |                     |              ||
@@ -44,7 +44,7 @@
 | Situation 3   |       |      |      |      |
 | Situation 4   |       |      |      |      |
 
-### Interview 3
+### Interview 3 - Juan Camilo Ibáñez
 
 | Situation     | What? | How? | Why? | Who? |
 |---------------|-------|------|------|------|
@@ -87,5 +87,9 @@
 ## 6. Brainstorming Process & Solutions
 
 ---
+
+
+
+
 
 ## 7. Prototype Video & Description
