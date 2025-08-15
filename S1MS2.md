@@ -18,7 +18,7 @@
 |----|---------------|---------------------|--------------| ------ |
 |1| Juan Camilo Beltran      |                     |              | Sports Events |
 | 2|Pablo Méndez Morales     |                     |              | Finance Helper |
-|3| Member 3      |                     |              ||
+|3| Juan Camilo Ibáñez      |                     |              | Sports Events |
 |4| Member 4      |                     |              ||
 |5| Member 5      |                     |              ||
 |6| Member 6      |                     |              ||
