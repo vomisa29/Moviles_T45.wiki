@@ -2,6 +2,17 @@
 
 ***
 
+## Members
+
+| Name | GitHub User | Platform |
+| -------- | ------- |
+| Juan Camilo Beltrán | Juancabel   | Flutter |
+| Danna Lucia Castillo | dalu09   ||
+| Juan Pablo Méndez | Vomisa29  ||
+| Santiago  | -   ||
+| Juan Camilo   | - ||
+| Juan David | - ||
+
 ## Sprints 
 
 | Sprint   | Page |
@@ -11,13 +22,4 @@
 | S3 | [[Sprint 3]]  |
 | S4 | [[Sprint 4]]   |
 
-## Members
 
-| Name | GitHub User |
-| -------- | ------- |
-| Juan Camilo Beltrán | Juancabel   |
-| Danna Lucia Castillo | dalu09   |
-| Juan Pablo Méndez | Vomisa29  |
-| Santiago  | -   |
-| Juan Camilo   | - |
-| Juan David | - |
