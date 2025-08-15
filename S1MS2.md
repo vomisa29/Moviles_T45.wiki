@@ -17,7 +17,7 @@
 | Interview Index | Member        | Full Interview Link | Summary Link | Problem|
 |----|---------------|---------------------|--------------| ------ |
 |1| Juan Camilo Beltran      |                     |              | Sports Events |
-| 2|Member 2      |                     |              ||
+| 2|Pablo Méndez Morales     |                     |              | Finance Helper |
 |3| Member 3      |                     |              ||
 |4| Member 4      |                     |              ||
 |5| Member 5      |                     |              ||
