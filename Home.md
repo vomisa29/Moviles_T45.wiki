@@ -2,13 +2,13 @@
 
 ***
 
-## Members
+## The Team
 
 | Name | GitHub User | Platform |
 | -------- | ------- | ------ |
 | Juan Camilo Beltrán | Juancabel   | Flutter |
-| Danna Lucia Castillo | dalu09   ||
-| Juan Pablo Méndez | Vomisa29  ||
+| Danna Lucia Castillo | dalu09   | Kotlin |
+| Juan Pablo Méndez | Vomisa29  | FLutter |
 | David Santiago Gomez | Santigogo   | Flutter |
 | Juan Camilo Ibáñez| Juancibanez | Kotlin|
 | Juan David Valencia | Juanvalencia112 | Kotlin |
