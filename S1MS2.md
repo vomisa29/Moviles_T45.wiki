@@ -10,7 +10,7 @@
 | Friend Maker     |             |          1  |
 
 
-## 2&3. Interview Structure & Summary 
+## 2. Interview Structure & Summary 
 
 ### Interview Table (Team of 6)
 
