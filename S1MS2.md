@@ -104,7 +104,7 @@
 | Interview Index | Member                 | Full Interview Link | Summary Link | Problem |
 |-----------------|------------------------|---------------------|--------------|---------|
 | 1 | Juan Camilo Beltrán     | [Sports Interview](https://uniandes-my.sharepoint.com/:v:/g/personal/jc_beltrang1_uniandes_edu_co/EVwPea_5SCVDk-WCho244TwBvzmhLynWzg6kSal3ZdhfWg?e=wPOsfs) | [Sports 1 Summary](https://uniandes-my.sharepoint.com/:u:/r/personal/jc_beltrang1_uniandes_edu_co/Documents/InterviewSummary.m4a?csf=1&web=1&e=HoDl12) | Sports Events |
-| 2 | Pablo Méndez Morales    | *(link pending)* | *(link pending)* | Finance Helper |
+| 2 | Pablo Méndez Morales    | https://github.com/user-attachments/assets/768f0563-d42f-493f-a7e8-8df4078f7ef8 | https://github.com/user-attachments/assets/b0876e47-312b-43bf-a9a6-73e0decea751 | Finance Helper |
 | 3 | Juan Camilo Ibáñez      | [Sports Interview](https://github.com/user-attachments/assets/60fe8df2-3eee-4091-98be-072435ca9c84) | *(link pending)* | Sports Events |
 | 4 | David Santiago Gómez    | [Second-Hand Exchange Hub Interview Audio (Español)](https://uniandes-my.sharepoint.com/:u:/g/personal/ds_gomezm1_uniandes_edu_co/EZB4TGIdGgBKt7vwsZJk_1IBH4OdO7kD1DNpcmc_jFesYw?e=cQzbGu), [Transcription](https://uniandes-my.sharepoint.com/:w:/g/personal/ds_gomezm1_uniandes_edu_co/ERupuv2K6eVDkjQfZn4Kwb8B9xJI9KWkItiMRFvu02SVZA?e=YOx1F9) | [Second-Hand Summary](https://uniandes-my.sharepoint.com/:u:/g/personal/ds_gomezm1_uniandes_edu_co/ESh7o7eIsJJJgjpk6L27tcEBIEMz0oTNAgFr8TOjBop6xA?e=sXDJj4) | Second-Hand Exchange Hub |
 | 5 | Juan David Valencia     | [Survey Football](https://github.com/user-attachments/files/21805166/Survey_football.mp3) | *(link pending)* | Sports Events |
@@ -114,7 +114,7 @@
 
 ## 4. Situations
 
-### Interview 1
+### Interview 1 - Juan Camilo Beltrán
 
 | Situation | What? | How? | Why? | Who? |
 |-----------|-------|------|------|------|
@@ -125,11 +125,11 @@
 
 
 
-### Interview 2
+### Interview 2 - Pablo Méndez
 
 | Situation     | What? | How? | Why? | Who? |
 |---------------|-------|------|------|------|
-| Situation 1   |       |      |      |      |
+| Situation 1   | A user frecuently loses track of her money. | It feels annoying, the fact that it happens frecuently on ly makes it worse. | Because she hasn't learned the proper ways to manage her money. | A 20 year old student. |
 | Situation 2   |       |      |      |      |
 | Situation 3   |       |      |      |      |
 | Situation 4   |       |      |      |      |
