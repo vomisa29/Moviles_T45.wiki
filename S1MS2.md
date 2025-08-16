@@ -120,10 +120,10 @@
 
 | Situation     | What? | How? | Why? | Who? |
 |---------------|-------|------|------|------|
-| Situation 1   |       |      |      |      |
-| Situation 2   |       |      |      |      |
-| Situation 3   |       |      |      |      |
-| Situation 4   |       |      |      |      |
+| Situation 1   |   The person looks for how to dispose of items that he no longer needs.    |   He looks doubtful as he does not know what could be the best solution for the disposal, if throwing it away or try to look for someone who may benefit the item.   |   Because the items are still usable, the person does not need them anymore, but he does not know someone who could benefit from the items.   |  Young male/female, college student, variate interests, looking for clearing space on his home.    |
+| Situation 2   |    The person looks for electronics materials for an specific project.   |   Looks on different University's Whatsapp groups, asking if someone has some of the items he is looking for.    |   Because he only needs the items for this project and he does not want to spend too much money on it.   |   Young male/female, college student, looking to save money, creative, interested in create a new university project.   |
+| Situation 3   |   The person looks for books, lab coats, or study-related items for class.    |  Checks second-hand bookstores, asks classmates, or searches online groups, but often struggles to find very specific materials.    |   Because study resources are expensive, and second-hand options could provide affordable and sustainable alternatives.   |   Young male/female, college student in health or engineering areas, resourceful, budget-conscious, and environmentally aware.   |
+| Situation 4   |    The person has clothes in good condition that they no longer wear.   |   Tries to donate them or give them to friends, but often fails to find someone who really needs them, sometimes ending up throwing them away.   |   Because the clothes are still usable, and they would prefer to see them reused rather than wasted.   |   Young male/female, college student, socially conscious, wants to declutter while helping others.   |
 
 ### Interview 5
 
