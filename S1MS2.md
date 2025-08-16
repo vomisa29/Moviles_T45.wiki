@@ -193,20 +193,20 @@
 
 ### Protoype Views
 
-####1. Login 
+#### 1. Login 
 
 
 ![Imagen4Moviles](https://github.com/user-attachments/assets/bd287f41-95e0-4fb3-b80a-cc4928165af4)
 
-####2. Map
+#### 2. Map
 
 ![Imagen1Moviles](https://github.com/user-attachments/assets/adbb44c9-51b8-4b89-b180-656d7d8d4a21)
 
-####3. Create Event
+#### 3. Create Event
 
 ![Imagen2Moviles](https://github.com/user-attachments/assets/b8b7b3db-5937-47f8-aada-60925fd5063b)
 
-####4. Profile
+#### 4. Profile
 
 ![Imagen3Moviles](https://github.com/user-attachments/assets/3015a6a3-be69-4d22-92c8-2b507f1e83ac)
 
