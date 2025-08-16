@@ -183,7 +183,7 @@
 | Situation 3 | Difficulty when organizing the last game.                             | Coordinating schedules among a big group was very complicated. | Finding a common time and date is the most frustrating part of the process.           | A busy student with limited free time and friends with different schedules |
 | Situation 4 | Opinion about a potential sports app with maps and invitations.       | He would use it to check time, date, and place of nearby games.| To discover new matches and meet people beyond his close circle; more opportunities.  | A social, curious person open to meeting new people through sports |
 
-### Interview 6
+### Interview 6 - Danna Lucia Castillo
 
 | Situation                     | What? | How? | Why? | Who? |
 |-------------------------------|-------|------|------|------|
