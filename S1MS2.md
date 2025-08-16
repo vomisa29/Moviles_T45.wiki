@@ -62,12 +62,13 @@
 
 ### Interview 1
 
-| Situation     | What? | How? | Why? | Who? |
-|---------------|-------|------|------|------|
-| Situation 1   |       |      |      |      |
-| Situation 2   |       |      |      |      |
-| Situation 3   |       |      |      |      |
-| Situation 4   |       |      |      |      |
+| Situation | What? | How? | Why? | Who? |
+|-----------|-------|------|------|------|
+| 1 | A student wanted to practice judo as a child but had to stop after a few months. | They depended on their parents for transportation, and their parents couldn’t take them to practices. | Lack of parental availability and logistical support prevented them from continuing sports. | A young student interested in sports but dependent on family logistics. |
+| 2 | As an adult, the student wanted to start practicing tennis but never fully committed. | They considered classes but found the process of finding a place, scheduling, and transportation overwhelming. | Starting a sport requires effort to organize logistics, which discourages participation. | A university student with interest in sports but discouraged by organizational barriers. |
+| 3 | The student tried playing with people who were much more experienced. | They felt uncomfortable because others had to spend time teaching instead of playing. | Differences in skill level make games frustrating for both beginners and advanced players. | A beginner-level player who wants to participate but fears being mismatched. |
+| 4 | The student imagined joining large group sports events like soccer but found it unrealistic. | They thought coordinating schedules and balancing skill levels among many players would be too difficult. | Organizing sports events is frustrating due to scheduling conflicts and mismatched expertise. | A casual sports enthusiast who wants group events but struggles with coordination and inclusivity. |
+
 
 ### Interview 2
 
