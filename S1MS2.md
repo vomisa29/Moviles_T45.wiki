@@ -176,14 +176,14 @@
 | Situation 3   |   The person looks for books, lab coats, or study-related items for class.    |  Checks second-hand bookstores, asks classmates, or searches online groups, but often struggles to find very specific materials.    |   Because study resources are expensive, and second-hand options could provide affordable and sustainable alternatives.   |   Young male/female, college student in health or engineering areas, resourceful, budget-conscious, and environmentally aware.   |
 | Situation 4   |    The person has clothes in good condition that they no longer wear.   |   Tries to donate them or give them to friends, but often fails to find someone who really needs them, sometimes ending up throwing them away.   |   Because the clothes are still usable, and they would prefer to see them reused rather than wasted.   |   Young male/female, college student, socially conscious, wants to declutter while helping others.   |
 
-### Interview 5
+### Interview 5 -Juan David Valencia
 
-| Situation     | What? | How? | Why? | Who? |
-|---------------|-------|------|------|------|
-| Situation 1   |       |      |      |      |
-| Situation 2   |       |      |      |      |
-| Situation 3   |       |      |      |      |
-| Situation 4   |       |      |      |      |
+| Situation   | What?                                                                 | How?                                                           | Why?                                                                                  | Who?                                    |
+|-------------|----------------------------------------------------------------------|---------------------------------------------------------------|--------------------------------------------------------------------------------------|-----------------------------------------|
+| Situation 1 | Julián does not practice sports regularly, but mainly plays soccer.   | He plays occasionally with friends.                           | Soccer is his favorite sport, but he doesn’t have a fixed routine.                    | A computer science student, young, plays soccer casually |
+| Situation 2 | Organizing games with his friends.                                    | Uses WhatsApp messages or creates a group chat.                | It is the easiest tool he already uses daily.                                         | A digital-native student, relies on simple communication apps |
+| Situation 3 | Difficulty when organizing the last game.                             | Coordinating schedules among a big group was very complicated. | Finding a common time and date is the most frustrating part of the process.           | A busy student with limited free time and friends with different schedules |
+| Situation 4 | Opinion about a potential sports app with maps and invitations.       | He would use it to check time, date, and place of nearby games.| To discover new matches and meet people beyond his close circle; more opportunities.  | A social, curious person open to meeting new people through sports |
 
 ### Interview 6
 
