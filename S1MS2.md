@@ -19,7 +19,7 @@
 |1| Juan Camilo Beltran      |         [Sports Interview](https://uniandes-my.sharepoint.com/:v:/g/personal/jc_beltrang1_uniandes_edu_co/EVwPea_5SCVDk-WCho244TwBvzmhLynWzg6kSal3ZdhfWg?e=wPOsfs)           |              | Sports Events |
 |2| Pablo Méndez Morales     |                     |              | Finance Helper |
 |3| Juan Camilo Ibáñez      | [Sports Interview](https://github.com/user-attachments/assets/60fe8df2-3eee-4091-98be-072435ca9c84) |              | Sports Events |
-|4| Santiago Gómez     |[Second-Hand Exchange Hub Interview Audio (Español)] (https://uniandes-my.sharepoint.com/:u:/g/personal/ds_gomezm1_uniandes_edu_co/EZB4TGIdGgBKt7vwsZJk_1IBH4OdO7kD1DNpcmc_jFesYw?e=cQzbGu) [Second-Hand Exchange Hub Transcription] (https://uniandes-my.sharepoint.com/:w:/g/personal/ds_gomezm1_uniandes_edu_co/ERupuv2K6eVDkjQfZn4Kwb8B9xJI9KWkItiMRFvu02SVZA?e=YOx1F9) |https://uniandes-my.sharepoint.com/:u:/g/personal/ds_gomezm1_uniandes_edu_co/ESh7o7eIsJJJgjpk6L27tcEBIEMz0oTNAgFr8TOjBop6xA?e=sXDJj4|Second-Hand Exchange Hub|
+|4| Santiago Gómez     |[Second-Hand Exchange Hub Interview Audio (Español)](https://uniandes-my.sharepoint.com/:u:/g/personal/ds_gomezm1_uniandes_edu_co/EZB4TGIdGgBKt7vwsZJk_1IBH4OdO7kD1DNpcmc_jFesYw?e=cQzbGu)  [Second-Hand Exchange Hub Transcription](https://uniandes-my.sharepoint.com/:w:/g/personal/ds_gomezm1_uniandes_edu_co/ERupuv2K6eVDkjQfZn4Kwb8B9xJI9KWkItiMRFvu02SVZA?e=YOx1F9)|https://uniandes-my.sharepoint.com/:u:/g/personal/ds_gomezm1_uniandes_edu_co/ESh7o7eIsJJJgjpk6L27tcEBIEMz0oTNAgFr8TOjBop6xA?e=sXDJj4|Second-Hand Exchange Hub|
 |5| Member 5      |                     |              ||
 |6| Member 6      |                     |              ||
 
