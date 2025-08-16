@@ -190,3 +190,24 @@
 
 
 ## 7. Prototype Video & Description
+
+### Protoype Views
+
+####1. Login 
+
+
+![Imagen4Moviles](https://github.com/user-attachments/assets/bd287f41-95e0-4fb3-b80a-cc4928165af4)
+
+####2. Map
+
+![Imagen1Moviles](https://github.com/user-attachments/assets/adbb44c9-51b8-4b89-b180-656d7d8d4a21)
+
+####3. Create Event
+
+![Imagen2Moviles](https://github.com/user-attachments/assets/b8b7b3db-5937-47f8-aada-60925fd5063b)
+
+####4. Profile
+
+![Imagen3Moviles](https://github.com/user-attachments/assets/3015a6a3-be69-4d22-92c8-2b507f1e83ac)
+
+Video Link: https://uniandes-my.sharepoint.com/:v:/g/personal/jc_beltrang1_uniandes_edu_co/EfktWNHEUohMuPy4PD6G5_4BjQDxW5_QY29X4TdAsF274Q?e=283aAB&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
