@@ -6,7 +6,7 @@
 |---------------|-------------|------------|
 | Sports Events    | A lot of practitioners of sports find it difficult to gather a complete group of leveled/on-pared people willing to play a match in certain time slots and places. |      3      |
 | Finance Helper     | The problem is that many people lack a clear understanding of their spending habits, making it hard to stay organized and manage their finances effectively. |     1       |
-| Second Hand Exchange Hub     |      Students often have books, electronics, clothes, and even furniture they no longer use. An app could let students buy, sell or give away these items within an specific community, making it safer, cheaper, and more sustainable than public marketplaces. |        1    |
+| Second-Hand Exchange Hub     |      Students often have books, electronics, clothes, and even furniture they no longer use. An app could let students buy, sell or give away these items within an specific community, making it safer, cheaper, and more sustainable than public marketplaces. |        1    |
 | Friend Maker     | Many university students find it difficult to make new friends, especially in their first semesters, as large class sizes, unfamiliar environments, cultural differences, and shyness make it harder to connect with others.|          1  |
 
 
@@ -45,6 +45,13 @@
 |----------|----------|------|
 | Would you pay a small fee or subscription if the app guaranteed confirmed games with players at your skill level? | Validate whether monetization is viable or if interviewees expect it to be free. Helps assess future business model. | Open |
 
+
+### Interview Questions – Second-Hand Exchange Hub
+
+
+| Question | Purpose | Type |
+|----------|----------|------|
+| When you want to play your favorite sport (soccer, basketball, tennis, etc.), how do you usually find people to organize a game or join a team? | Identify whether interviewees use WhatsApp, social media, clubs, or personal networks. Helps uncover if lack of centralization is a real issue. | Open |
 
 ### Interview Table 
 
