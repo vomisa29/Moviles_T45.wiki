@@ -8,7 +8,7 @@
 | -------- | ------- | ------ |
 | Juan Camilo Beltrán | Juancabel   | Flutter |
 | Danna Lucia Castillo | dalu09   | Kotlin |
-| Juan Pablo Méndez | Vomisa29  | Flutter |
+| Pablo Méndez | Vomisa29  | Flutter |
 | David Santiago Gomez | Santigogo   | Flutter |
 | Juan Camilo Ibáñez| Juancibanez | Kotlin|
 | Juan David Valencia | Juanvalencia112 | Kotlin |
