@@ -64,10 +64,11 @@
 
 | Situation | What? | How? | Why? | Who? |
 |-----------|-------|------|------|------|
-| 1 | A student wanted to practice judo as a child but had to stop after a few months. | They depended on their parents for transportation, and their parents couldn’t take them to practices. | Lack of parental availability and logistical support prevented them from continuing sports. | A young student interested in sports but dependent on family logistics. |
-| 2 | As an adult, the student wanted to start practicing tennis but never fully committed. | They considered classes but found the process of finding a place, scheduling, and transportation overwhelming. | Starting a sport requires effort to organize logistics, which discourages participation. | A university student with interest in sports but discouraged by organizational barriers. |
-| 3 | The student tried playing with people who were much more experienced. | They felt uncomfortable because others had to spend time teaching instead of playing. | Differences in skill level make games frustrating for both beginners and advanced players. | A beginner-level player who wants to participate but fears being mismatched. |
-| 4 | The student imagined joining large group sports events like soccer but found it unrealistic. | They thought coordinating schedules and balancing skill levels among many players would be too difficult. | Organizing sports events is frustrating due to scheduling conflicts and mismatched expertise. | A casual sports enthusiast who wants group events but struggles with coordination and inclusivity. |
+| 1 | The student wanted to join sports but struggled to commit. | They considered taking classes but gave up due to transportation and organization issues. | Organizing participation in sports requires too much effort without centralized tools. | A student interested in practicing sports but held back by logistics. |
+| 2 | When trying to join a sport casually, the student ended up in mismatched groups. | They joined games where players were much more experienced, making them feel out of place. | Lack of organization by skill level leads to uncomfortable experiences. | A beginner-level player who wants to participate without pressure. |
+| 3 | The student recognized that team sports like soccer are difficult to organize. | They imagined the scheduling conflicts and balancing skill levels among many people. | Large sports events require coordination that current informal methods (chats, word-of-mouth) don’t solve well. | A casual sports enthusiast who wants to play soccer but struggles with coordination. |
+| 4 | The student liked the idea of linking beginner courses to tournaments. | They described how courses could help new players enter organized events confidently. | Connecting learning with organized play reduces barriers for newcomers and makes events more inclusive. | A student motivated to try sports if pathways are clear and accessible. |
+
 
 
 ### Interview 2
