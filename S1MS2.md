@@ -7,7 +7,7 @@
 | Sports Events    | A lot of practitioners of sports find it difficult to gather a complete group of leveled/on-pared people willing to play a match in certain time slots and places. |      3      |
 | Finance Helper     | The problem is that many people lack a clear understanding of their spending habits, making it hard to stay organized and manage their finances effectively. |     1       |
 | Second-Hand Exchange Hub     |      Students often have books, electronics, clothes, and even furniture they no longer use. An app could let students buy, sell or give away these items within an specific community, making it safer, cheaper, and more sustainable than public marketplaces. |        1    |
-| Friend Maker     | Many university students find it difficult to make new friends, especially in their first semesters, as large class sizes, unfamiliar environments, cultural differences, and shyness make it harder to connect with others.|          1  |
+| Friends Maker     | Many university students find it difficult to make new friends, especially in their first semesters, as large class sizes, unfamiliar environments, cultural differences, and shyness make it harder to connect with others.|          1  |
 
 
 ## 2. Interview Structure & Summary 
@@ -72,6 +72,34 @@
 | If there were an application that allowed you to connect with people who want to give away or sell such items, would you use it?| Validate the hypothesis of a potential solution (acceptance of an app). | Confrontational (hypothesis-driven) |
 |And what features would you like to find in such an application?|Gather insights about user expectations and functional requirements of a solution.|Open|
 
+### Interview Questions – Friends Maker
+
+#### General Curiosity  
+
+| Question | Purpose | Type |
+|----------|----------|------|
+| How would you describe your social experience so far at university? | Explore general experience and identify if the problem exists. | Open |
+| Can you share an example of a positive or challenging moment related to meeting new people here? | Get specific stories and deeper insight into experiences. | Open |
+
+---
+
+#### Focused Curiosity  
+
+| Question | Purpose | Type |
+|----------|----------|------|
+| How do you usually meet new people at the university? | Identify the main channels or spaces where social interactions occur. | Open |
+| After facing difficulties making friends, what have you tried to overcome them? | Investigate strategies and coping mechanisms. | Open |
+| How did that make you feel? | Capture emotions, perceptions, and personal reflections. | Probing |
+
+---
+
+#### Confrontational Curiosity  
+
+| Question | Purpose | Type |
+|----------|----------|------|
+| Would you say it is more about lack of opportunities, personal shyness, or something else? | Validate hypotheses about the causes of the problem. | Confrontational (hypothesis-driven) |
+| If there were a tool or app to help connect students with similar interests, would you use it or why not? | Validate interest in a potential solution. | Confrontational (hypothesis-driven) |
+| What would you expect from this type of app? | Gather insights about expected features and usability requirements. | Open |
 
 ### Interview Table 
 
