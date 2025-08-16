@@ -12,6 +12,40 @@
 
 ## 2. Interview Structure & Summary 
 
+### Introduction and Background Information
+
+| Question | Purpose | Type |
+|----------|----------|------|
+| Do you consent to being recorded? | To obtain consent for recording, ensuring ethical transparency and accurate documentation. Builds trust with the interviewee. | Closed (Yes/No) |
+| What’s your name? | To gather basic identifying information about the interviewee. Provides context for analysis. | Open |
+| Are you a student? | To understand the interviewee’s current role (student, worker, both). Helps categorize respondents. | Closed (Yes/No) |
+| Do you practice any sports regularly? | To establish the interviewee’s current sports habits and level of involvement. | Closed (Yes/No) |
+
+### Interview Questions – Sports App
+
+| Question | Purpose | Type |
+|----------|----------|------|
+| When you want to play your favorite sport (soccer, basketball, tennis, etc.), how do you usually find people to organize a game or join a team? | Identify whether interviewees use WhatsApp, social media, clubs, or personal networks. Helps uncover if lack of centralization is a real issue. | Open |
+
+#### Frustrations / Pain Points
+
+| Question | Purpose | Type |
+|----------|----------|------|
+| The last time you tried to organize or join a game, what was the most difficult or frustrating part of the process? | Uncover friction points such as scheduling conflicts, location issues, mismatched skill levels, or last-minute cancellations. | Open |
+
+#### Interest in the Proposed Solution
+
+| Question | Purpose | Type |
+|----------|----------|------|
+| If there were an app that, based on your preferences and location, showed you nearby game invitations, would you use it? Why or why not? | Measure real interest in the proposed solution. Explore motivations to use the app and potential adoption barriers. | Open |
+
+#### Willingness to Engage / Pay (Optional)
+
+| Question | Purpose | Type |
+|----------|----------|------|
+| Would you pay a small fee or subscription if the app guaranteed confirmed games with players at your skill level? | Validate whether monetization is viable or if interviewees expect it to be free. Helps assess future business model. | Open |
+
+
 ### Interview Table 
 
 | Interview Index | Member        | Full Interview Link | Summary Link | Problem|
