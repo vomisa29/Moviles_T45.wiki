@@ -6,7 +6,7 @@
 |---------------|-------------|------------|
 | Sports Events    | A lot of practitioners of sports find it difficult to gather a complete group of leveled/on-pared people willing to play a match in certain time slots and places. |      3      |
 | Finance Helper     | The problem is that many people lack a clear understanding of their spending habits, making it hard to stay organized and manage their finances effectively. |     1       |
-| Event Finder     |             |        1    |
+| Second Hand Exchange Hub     |      Students often have books, electronics, clothes, and even furniture they no longer use. An app could let students buy, sell or give away these items within an specific community, making it safer, cheaper, and more sustainable than public marketplaces. |        1    |
 | Friend Maker     | Many university students find it difficult to make new friends, especially in their first semesters, as large class sizes, unfamiliar environments, cultural differences, and shyness make it harder to connect with others.|          1  |
 
 
