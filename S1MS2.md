@@ -1,5 +1,3 @@
-# MS2 – Detailed Description
-
 ## 1. Selected Problems
 
 | Problem       | Description | # Interviews |
@@ -127,11 +125,11 @@
 
 | Interview Index | Member                 | Full Interview Link | Summary Link | Problem |
 |-----------------|------------------------|---------------------|--------------|---------|
-| 1 | Juan Camilo Beltrán     | [Sports Interview](https://uniandes-my.sharepoint.com/:v:/g/personal/jc_beltrang1_uniandes_edu_co/EVwPea_5SCVDk-WCho244TwBvzmhLynWzg6kSal3ZdhfWg?e=wPOsfs) | [Sports 1 Summary](https://uniandes-my.sharepoint.com/:u:/r/personal/jc_beltrang1_uniandes_edu_co/Documents/InterviewSummary.m4a?csf=1&web=1&e=HoDl12) | Sports Events |
-| 2 | Pablo Méndez Morales    | https://github.com/user-attachments/assets/768f0563-d42f-493f-a7e8-8df4078f7ef8 | https://github.com/user-attachments/assets/b0876e47-312b-43bf-a9a6-73e0decea751 | Finance Helper |
-| 3 | Juan Camilo Ibáñez      | [Sports Interview](https://github.com/user-attachments/assets/60fe8df2-3eee-4091-98be-072435ca9c84) | *(link pending)* | Sports Events |
+| 1 | Juan Camilo Beltrán     | [Sports Interview 1](https://uniandes-my.sharepoint.com/:v:/g/personal/jc_beltrang1_uniandes_edu_co/EVwPea_5SCVDk-WCho244TwBvzmhLynWzg6kSal3ZdhfWg?e=wPOsfs) | [Sports Summary 1](https://uniandes-my.sharepoint.com/:u:/r/personal/jc_beltrang1_uniandes_edu_co/Documents/InterviewSummary.m4a?csf=1&web=1&e=HoDl12) | Sports Events |
+| 2 | Pablo Méndez Morales    | [Finance Helper Interview](https://github.com/user-attachments/assets/768f0563-d42f-493f-a7e8-8df4078f7ef8) | [Finance Helper summary](https://github.com/user-attachments/assets/b0876e47-312b-43bf-a9a6-73e0decea751) | Finance Helper |
+| 3 | Juan Camilo Ibáñez      | [Sports Interview 2](https://github.com/user-attachments/assets/60fe8df2-3eee-4091-98be-072435ca9c84) | [Sports Summary 2](link pending) | Sports Events |
 | 4 | David Santiago Gómez    | [Second-Hand Exchange Hub Interview Audio (Español)](https://uniandes-my.sharepoint.com/:u:/g/personal/ds_gomezm1_uniandes_edu_co/EZB4TGIdGgBKt7vwsZJk_1IBH4OdO7kD1DNpcmc_jFesYw?e=cQzbGu), [Transcription](https://uniandes-my.sharepoint.com/:w:/g/personal/ds_gomezm1_uniandes_edu_co/ERupuv2K6eVDkjQfZn4Kwb8B9xJI9KWkItiMRFvu02SVZA?e=YOx1F9) | [Second-Hand Summary](https://uniandes-my.sharepoint.com/:u:/g/personal/ds_gomezm1_uniandes_edu_co/ESh7o7eIsJJJgjpk6L27tcEBIEMz0oTNAgFr8TOjBop6xA?e=sXDJj4) | Second-Hand Exchange Hub |
-| 5 | Juan David Valencia     | [Survey Football](https://github.com/user-attachments/files/21805166/Survey_football.mp3) | *(link pending)* | Sports Events |
+| 5 | Juan David Valencia     | [Survey Football](https://github.com/user-attachments/files/21805166/Survey_football.mp3) | [Sports Summary 3](link pending) | Sports Events |
 | 6 | Danna Lucía Castillo    | [Friends Maker Interview](https://uniandes-my.sharepoint.com/:v:/r/personal/d_castillop_uniandes_edu_co/Documents/V%C3%ADdeos/Clipchamp/Interview%20-%20Friends%20Maker/Exports/Interview%20-%20Friends%20Maker.mp4?csf=1&web=1&e=h1eFlX) | [Friends Maker Summary](https://uniandes-my.sharepoint.com/:v:/r/personal/d_castillop_uniandes_edu_co/Documents/V%C3%ADdeos/Clipchamp/Proyecto%20de%20v%C3%ADdeo/Exports/Summary%20-%20Friends%20Maker.mp4?csf=1&web=1&e=MZMYcR) | Friends Maker |
 
 ***
@@ -201,37 +199,43 @@
 ### Journey Map Sports Events
 <img  alt="Journey Map Sports Events" src="https://github.com/user-attachments/assets/8a5f98e2-5872-4057-aa72-d6bb7eaee305" />
 
-### Journey Map Sports Events
+### Journey Map Finance Helper
+<img alt="Journey Map Finance (1)" src="https://github.com/user-attachments/assets/1379ce5d-e436-4d9f-bb10-268b8ab182e3" />
+
 ***
 
-
 ## 6. Brainstorming Process & Solutions
+### Brainstorming Process Description
 
----
+Our brainstorming process followed a divergent–convergent approach:
 
+**1. Idea Generation (Divergence):**
+Each team member freely shared ideas, writing them on virtual post-its and placing them on a collaborative board. At this stage, the goal was to generate as many ideas as possible without judging or discarding any, fostering creativity and openness.
 
+**2. Voting and Prioritization:**
+Once the board was full, we reviewed the ideas and each member voted for the ones they considered most relevant, innovative, or feasible. This allowed us to identify which ideas had the strongest support from the group.
 
+<img alt="Divergence" src="https://github.com/user-attachments/assets/03c9b6be-d94e-4dd8-8489-f4e6e457e393" />
 
+----
+
+**3. Convergence and Selection:**
+Finally, we discussed the top-voted ideas to evaluate their potential impact and alignment with the problem we were solving. Through this discussion, we converged toward the **best single solution (or set of solutions)**, ensuring consensus and clarity on the next steps.
+
+<img alt="convergencia" src="https://github.com/user-attachments/assets/7be2934c-39e4-4dbe-87be-68d804c00698" />
+
+***
 
 ## 7. Prototype Video & Description
 
-### Protoype Views
+### Prototype Views
 
-#### 1. Login 
+| **1. Login** | **2. Map** |
+|---------------|-------------|
+| ![Imagen4Moviles](https://github.com/user-attachments/assets/bd287f41-95e0-4fb3-b80a-cc4928165af4) | ![Imagen1Moviles](https://github.com/user-attachments/assets/adbb44c9-51b8-4b89-b180-656d7d8d4a21) |
 
+| **3. Create Event** | **4. Profile** |
+|----------------------|------------------|
+| ![Imagen2Moviles](https://github.com/user-attachments/assets/b8b7b3db-5937-47f8-aada-60925fd5063b) | ![Imagen3Moviles](https://github.com/user-attachments/assets/3015a6a3-be69-4d22-92c8-2b507f1e83ac) |
 
-![Imagen4Moviles](https://github.com/user-attachments/assets/bd287f41-95e0-4fb3-b80a-cc4928165af4)
-
-#### 2. Map
-
-![Imagen1Moviles](https://github.com/user-attachments/assets/adbb44c9-51b8-4b89-b180-656d7d8d4a21)
-
-#### 3. Create Event
-
-![Imagen2Moviles](https://github.com/user-attachments/assets/b8b7b3db-5937-47f8-aada-60925fd5063b)
-
-#### 4. Profile
-
-![Imagen3Moviles](https://github.com/user-attachments/assets/3015a6a3-be69-4d22-92c8-2b507f1e83ac)
-
-Video Link: https://uniandes-my.sharepoint.com/:v:/g/personal/jc_beltrang1_uniandes_edu_co/EfktWNHEUohMuPy4PD6G5_4BjQDxW5_QY29X4TdAsF274Q?e=283aAB&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
+### Video Link: [Prototype Video](https://uniandes-my.sharepoint.com/:v:/g/personal/jc_beltrang1_uniandes_edu_co/EfktWNHEUohMuPy4PD6G5_4BjQDxW5_QY29X4TdAsF274Q?e=283aAB&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
