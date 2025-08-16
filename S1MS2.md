@@ -108,7 +108,7 @@
 | 3 | Juan Camilo Ibáñez      | [Sports Interview](https://github.com/user-attachments/assets/60fe8df2-3eee-4091-98be-072435ca9c84) | *(link pending)* | Sports Events |
 | 4 | David Santiago Gómez    | [Second-Hand Exchange Hub Interview Audio (Español)](https://uniandes-my.sharepoint.com/:u:/g/personal/ds_gomezm1_uniandes_edu_co/EZB4TGIdGgBKt7vwsZJk_1IBH4OdO7kD1DNpcmc_jFesYw?e=cQzbGu), [Transcription](https://uniandes-my.sharepoint.com/:w:/g/personal/ds_gomezm1_uniandes_edu_co/ERupuv2K6eVDkjQfZn4Kwb8B9xJI9KWkItiMRFvu02SVZA?e=YOx1F9) | [Summary](https://uniandes-my.sharepoint.com/:u:/g/personal/ds_gomezm1_uniandes_edu_co/ESh7o7eIsJJJgjpk6L27tcEBIEMz0oTNAgFr8TOjBop6xA?e=sXDJj4) | Second-Hand Exchange Hub |
 | 5 | Juan David Valencia     | [Survey Football](https://github.com/user-attachments/files/21805166/Survey_football.mp3) | *(link pending)* | Sports Events |
-| 6 | Danna Lucía Castillo    | [Friends Maker Interview](https://uniandes-my.sharepoint.com/:v:/r/personal/d_castillop_uniandes_edu_co/Documents/V%C3%ADdeos/Clipchamp/Interview%20-%20Friends%20Maker/Exports/Interview%20-%20Friends%20Maker.mp4?csf=1&web=1&e=h1eFlX) | *(link pending)* | Friends Maker |
+| 6 | Danna Lucía Castillo    | [Friends Maker Interview](https://uniandes-my.sharepoint.com/:v:/r/personal/d_castillop_uniandes_edu_co/Documents/V%C3%ADdeos/Clipchamp/Interview%20-%20Friends%20Maker/Exports/Interview%20-%20Friends%20Maker.mp4?csf=1&web=1&e=h1eFlX) | [Friends Maker Summary](https://uniandes-my.sharepoint.com/:v:/r/personal/d_castillop_uniandes_edu_co/Documents/V%C3%ADdeos/Clipchamp/Proyecto%20de%20v%C3%ADdeo/Exports/Summary%20-%20Friends%20Maker.mp4?csf=1&web=1&e=MZMYcR) | Friends Maker |
 
 ***
 
@@ -170,10 +170,16 @@
 | 3. Overcoming shyness through social outings | The student accepts invitations to social outings, such as cafés or movies, with classmates. | The person behaves nervously at first, unsure of what to say or how to act. She looks hesitant and uncomfortable outside her comfort zone, but gradually becomes more confident and engaged. | She/He pushes herself because she knows this is the only way to make friends. Fear and insecurity slow her down, but the desire to belong and enjoy university life motivates her. | An introverted university student trying to be more open. Classmates who are more outgoing and socially comfortable act as facilitators. |
 | 4, Barriers due to time and schedules | The student tries to make plans with peers, but differences in schedules, tastes, and priorities make it difficult. | The person feels frustrated because even when there is common interest, students rarely find the time. The person notices that peers are also busy and tired, which limits chances for bonding. | The intense workload and responsibilities of university life leave little space for social activities. Students are often too focused on their own tasks to prioritize friendships. | Busy and ambitious university students, often stressed and tired, who value academic commitments but find it difficult to make space for social life. |
 
+***
 
 ## 5. Journey Maps
 
----
+### Journey Map Sports Events
+<img  alt="Journey Map Sports Events" src="https://github.com/user-attachments/assets/8a5f98e2-5872-4057-aa72-d6bb7eaee305" />
+
+### Journey Map Sports Events
+***
+
 
 ## 6. Brainstorming Process & Solutions
 
