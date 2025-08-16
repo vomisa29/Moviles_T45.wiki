@@ -48,10 +48,30 @@
 
 ### Interview Questions – Second-Hand Exchange Hub
 
+#### General Curiosity
 
 | Question | Purpose | Type |
 |----------|----------|------|
-| When you want to play your favorite sport (soccer, basketball, tennis, etc.), how do you usually find people to organize a game or join a team? | Identify whether interviewees use WhatsApp, social media, clubs, or personal networks. Helps uncover if lack of centralization is a real issue. | Open |
+| Do you currently have things at home that you no longer use? | Identify whether the phenomenon exists (unused items). | Closed |
+|And have you ever thought about giving away or selling these items?|Explore attitudes toward disposal of items.|Closed (encourages elaboration)|
+|On the other hand, have you ever used second-hand clothing, books, study materials, furniture, or any other type of item?| Explore personal experience with second-hand consumption.|Closed (with opportunity to expand)|
+
+#### Focused Curiosity
+
+| Question | Purpose | Type |
+|----------|----------|------|
+| And in those cases, have you found any barriers when trying to give away those items?| Investigate challenges and problems in giving away items. | Open |
+|And how have you felt about that?|Capture emotions and personal perceptions about the issue.|Probing|
+|And how have you accessed those kinds of items?| Identify channels and habits for acquiring second-hand items.|Open|
+|And have you found any barriers when looking for study materials or other second-hand items?|Discover difficulties in searching or acquiring second-hand items.|Open|
+
+#### Confrontational Curiosity
+
+| Question | Purpose | Type |
+|----------|----------|------|
+| If there were an application that allowed you to connect with people who want to give away or sell such items, would you use it?| Validate the hypothesis of a potential solution (acceptance of an app). | Confrontational (hypothesis-driven) |
+|And what features would you like to find in such an application?|Gather insights about user expectations and functional requirements of a solution.|Open|
+
 
 ### Interview Table 
 
