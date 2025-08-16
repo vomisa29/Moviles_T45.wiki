@@ -81,8 +81,6 @@
 | How would you describe your social experience so far at university? | Explore general experience and identify if the problem exists. | Open |
 | Can you share an example of a positive or challenging moment related to meeting new people here? | Get specific stories and deeper insight into experiences. | Open |
 
----
-
 #### Focused Curiosity  
 
 | Question | Purpose | Type |
@@ -91,8 +89,6 @@
 | After facing difficulties making friends, what have you tried to overcome them? | Investigate strategies and coping mechanisms. | Open |
 | How did that make you feel? | Capture emotions, perceptions, and personal reflections. | Probing |
 
----
-
 #### Confrontational Curiosity  
 
 | Question | Purpose | Type |
@@ -100,6 +96,8 @@
 | Would you say it is more about lack of opportunities, personal shyness, or something else? | Validate hypotheses about the causes of the problem. | Confrontational (hypothesis-driven) |
 | If there were a tool or app to help connect students with similar interests, would you use it or why not? | Validate interest in a potential solution. | Confrontational (hypothesis-driven) |
 | What would you expect from this type of app? | Gather insights about expected features and usability requirements. | Open |
+
+***
 
 ### Interview Table 
 
@@ -110,7 +108,7 @@
 |3| Juan Camilo Ibáñez      | [Sports Interview](https://github.com/user-attachments/assets/60fe8df2-3eee-4091-98be-072435ca9c84) |              | Sports Events |
 |4| David Santiago Gómez     |[Second-Hand Exchange Hub Interview Audio (Español)](https://uniandes-my.sharepoint.com/:u:/g/personal/ds_gomezm1_uniandes_edu_co/EZB4TGIdGgBKt7vwsZJk_1IBH4OdO7kD1DNpcmc_jFesYw?e=cQzbGu) -- [Second-Hand Exchange Hub Transcription](https://uniandes-my.sharepoint.com/:w:/g/personal/ds_gomezm1_uniandes_edu_co/ERupuv2K6eVDkjQfZn4Kwb8B9xJI9KWkItiMRFvu02SVZA?e=YOx1F9)|https://uniandes-my.sharepoint.com/:u:/g/personal/ds_gomezm1_uniandes_edu_co/ESh7o7eIsJJJgjpk6L27tcEBIEMz0oTNAgFr8TOjBop6xA?e=sXDJj4|Second-Hand Exchange Hub|
 |5| Juan David Valencia    | [Survey_football.mp3](https://github.com/user-attachments/files/21805166/Survey_football.mp3) |   Sports Events|
-|6| Member 6      |                     |              ||
+|6| Danna Lucia Castillo |                     |              ||
 
 
 ## 4. Situations
@@ -164,12 +162,13 @@
 
 ### Interview 6
 
-| Situation     | What? | How? | Why? | Who? |
-|---------------|-------|------|------|------|
-| Situation 1   |       |      |      |      |
-| Situation 2   |       |      |      |      |
-| Situation 3   |       |      |      |      |
-| Situation 4   |       |      |      |      |
+| Situation                     | What? | How? | Why? | Who? |
+|-------------------------------|-------|------|------|------|
+| Difficulty making friends in first semesters | A student spends her first semesters at university without making close friends. She attends classes and then leaves without social interaction. | She appears quiet and reserved, avoiding unnecessary conversations. The experience affects her negatively — she feels lonely and disconnected during this stage. | She may feel insecure about approaching others, possibly afraid of rejection. The large and overwhelming university environment makes her hesitant to take the first step. | A young Computer Systems Engineering student in her early semesters, shy and introverted, with little prior experience in building friendships in such a big setting. |
+| Challenge of connecting with diverse peers | The student interacts with peers from very different backgrounds, cultures, and interests. | She appreciates the diversity, seeing it as enriching, but struggles to form deeper connections. She often feels that maintaining relationships with very different people is exhausting. | She values learning from others but sometimes avoids socializing when it feels too demanding. She wants connection but is discouraged when the effort outweighs the reward. | University classmates from diverse programs and cultural contexts. The student herself — curious but cautious, balancing the desire to connect with the fear of wasting energy. |
+| Overcoming shyness through social outings | The student accepts invitations to social outings, such as cafés or movies, with classmates. | She behaves nervously at first, unsure of what to say or how to act. She looks hesitant and uncomfortable outside her comfort zone, but gradually becomes more confident and engaged. | She pushes herself because she knows this is the only way to make friends. Fear and insecurity slow her down, but the desire to belong and enjoy university life motivates her. | An introverted university student trying to be more open. Classmates who are more outgoing and socially comfortable act as facilitators. |
+| Barriers due to time and schedules | The student tries to make plans with peers, but differences in schedules, tastes, and priorities make it difficult. | She feels frustrated because even when there is common interest, students rarely find the time. She notices that peers are also busy and tired, which limits chances for bonding. | The intense workload and responsibilities of university life leave little space for social activities. Students are often too focused on their own tasks to prioritize friendships. | Busy and ambitious university students, often stressed and tired, who value academic commitments but find it difficult to make space for social life. |
+
 
 ## 5. Journey Maps
 
