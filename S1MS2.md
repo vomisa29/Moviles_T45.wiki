@@ -97,6 +97,30 @@
 | If there were a tool or app to help connect students with similar interests, would you use it or why not? | Validate interest in a potential solution. | Confrontational (hypothesis-driven) |
 | What would you expect from this type of app? | Gather insights about expected features and usability requirements. | Open |
 
+### Interview Questions – Finance Helper
+
+#### General Curiosity  
+
+| Question | Purpose | Type |
+|----------|----------|------|
+| Have you experienced issues regarding the way you spend your money? | Explore general experience and identify if the problem exists. | Open |
+
+#### Focused Curiosity  
+
+| Question | Purpose | Type |
+|----------|----------|------|
+| How do feel regarding the problem? | It gives an idea of pain points of the user. | Open |
+| Have you percieved this problem? | Get insights regarding how the user experiences the situation. | Probing |
+
+#### Confrontational Curiosity  
+
+| Question | Purpose | Type |
+|----------|----------|------|
+| Do you find the app useful? | Explore if the solution could be beneficial.. | Confrontational (hypothesis-driven) |
+| What functions would you expect? | Validate interest in a potential solution. | Confrontational (hypothesis-driven) |
+
+
+
 ***
 
 ### Interview Table 
@@ -129,10 +153,10 @@
 
 | Situation     | What? | How? | Why? | Who? |
 |---------------|-------|------|------|------|
-| Situation 1   | A user frecuently loses track of her money. | It feels annoying, the fact that it happens frecuently on ly makes it worse. | Because she hasn't learned the proper ways to manage her money. | A 20 year old student. |
-| Situation 2   |       |      |      |      |
-| Situation 3   |       |      |      |      |
-| Situation 4   |       |      |      |      |
+|  1   | A user frecuently loses track of her money. | It feels annoying, the fact that it happens frecuently on ly makes it worse. | Because she hasn't learned the proper ways to manage her money. | A 20 year old student. |
+|  2   | A user has attempted to organize their finances by writting their expenses. | They feel loke it is aimless. It doesn't lead to any tangible results. | Because they recognize that is valuable and important to be organized in this area. | A young adult interested in being responsible with their money. |
+|  3   | A user has tried to use apps to organize their finances. | It makes them feel passive, as if they weren't part of the process. | Because the app seems convinient. | A 22 year old woman, who is starting to incurr in the labour market. |
+|  4   | A user tries and fails to organize their finances on their own. | Uncomfortable and useless. They wish that they could be more proficient with their financial skills. | Because they lack financial and math skills. | A university student. |
 
 ### Interview 3 - Juan Camilo Ibáñez
 
