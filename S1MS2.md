@@ -46,12 +46,12 @@
 
 ### Interview 3 - Juan Camilo Ibáñez
 
-| Situation     | What? | How? | Why? | Who? |
-|---------------|-------|------|------|------|
-| Situation 1   |       |      |      |      |
-| Situation 2   |       |      |      |      |
-| Situation 3   |       |      |      |      |
-| Situation 4   |       |      |      |      |
+| Situation | What? | How? | Why? | Who? |
+|-----------|-------|------|------|------|
+| 1. User looking for a last-minute football match | The user is browsing the app’s match listings, checking the start times and locations of upcoming games. | They appear anxious and are scrolling quickly, frequently refreshing the list. They tap on matches with imminent start times. | The user has a sudden gap in their schedule and wants to join a game before it starts. They fear spots will fill up quickly. | Young adult, active sports enthusiast, familiar with using sports apps, possibly competitive and spontaneous. |
+| 2. User struggling to gather a group for a football match | The user is creating a match event but notices that not enough people have joined yet. | They repeatedly check the participant count, send invites to friends, and post the event in local chat groups. Their actions are persistent but slightly tense. | The user needs a minimum number of players to make the game viable and is worried the match will be canceled. | Amateur player in a local sports community, socially active, values teamwork and reliable participation. |
+| 3. User trying to find teammates with a similar skill level | The user is applying multiple filters in the app to refine the search for players or matches. | They read profiles carefully, compare skill ratings, and hesitate before sending join requests. Movements are deliberate and thoughtful. | They want a balanced game experience without mismatches that could make the game less enjoyable or frustrating. | Intermediate-level football player, motivated by fair competition and good gameplay experience. |
+| 4. User just wants to see what sports events are around the area | The user is casually scrolling through the app’s events map, looking at different sports and locations. | They navigate slowly, zooming in and out on the map, occasionally tapping events to read details without committing to join. | They are exploring out of curiosity, maybe to plan future participation or simply stay aware of local sports activity. | Casual sports participant or spectator, open to various sports, not urgently seeking to play. |
 
 ### Interview 4 - David Santiago Gomez
 
