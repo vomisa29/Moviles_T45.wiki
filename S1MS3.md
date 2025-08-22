@@ -8,7 +8,7 @@
 
 ### Empathy Map 1
 
-<img width="1920" height="1080" alt="Modern Customer Empathy Map Brainstorm_20250822_114053_0000" src="https://github.com/user-attachments/assets/25681b4b-5164-4f2e-a17d-6bfcf6657054" />
+<img alt="Modern Customer Empathy Map Brainstorm_20250822_114053_0000" src="https://github.com/user-attachments/assets/25681b4b-5164-4f2e-a17d-6bfcf6657054" />
 
 
 ### Empathy Map 2
