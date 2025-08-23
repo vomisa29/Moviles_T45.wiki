@@ -34,8 +34,10 @@
 
 ## 4. Personas
 
+<img alt="Persona Moviles drawio" src="https://github.com/user-attachments/assets/0c398881-2b41-42f8-aaf0-0329a91114bd" />
 
 ### Persona 1
+
 ### Persona 2
 ### Persona 3
 
