@@ -37,6 +37,9 @@
 
 ### Empathy Map 5
 
+<img width="1920" height="1080" alt="Empathymap_JuanValencia" src="https://github.com/user-attachments/assets/3176b30e-a2a8-4050-9f51-ae919d8c41bc" />
+
+
 ***
 
 ## 4. Personas
@@ -47,6 +50,10 @@
 ![Persona PyS](https://github.com/user-attachments/assets/e0be9ed2-6a2c-40bc-9995-0dd9a16ce823)
 
 ### Persona 3
+
+
+<img alt="Persona drawio" src="https://github.com/user-attachments/assets/799f00fa-52d4-4a20-a180-9ebf7bd19a7b" />
+
 
 ***
 
