@@ -37,7 +37,7 @@
 
 ### Empathy Map 5
 
-<img width="1920" height="1080" alt="Empathymap_JuanValencia" src="https://github.com/user-attachments/assets/3176b30e-a2a8-4050-9f51-ae919d8c41bc" />
+<img alt="Empathymap_JuanValencia" src="https://github.com/user-attachments/assets/3176b30e-a2a8-4050-9f51-ae919d8c41bc" />
 
 
 ***
