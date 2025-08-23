@@ -59,6 +59,8 @@
 
 ## 5. Solution Description
 
+### _Athlo: Your match, your time, your team._
+
 This mobile application, to be developed using Kotlin for Android and Flutter for cross-platform deployment, is designed to address the recurring challenge faced by sports enthusiasts: the difficulty of finding, joining, and managing public or private sports events. By integrating modern mobile development practices with community-driven features, the app ensures accessibility, reliability, and a seamless user experience for both players and event organizers.
 
 At the foundation of the app is an interactive map API integration, which displays sports events available in real time while also offering visibility into upcoming events. This feature was selected because it provides users with an intuitive and location-based method of event discovery, solving the problem of not knowing “where” games are happening. In parallel, the application offers browsing and filtering tools, enabling users to narrow events by specific sports, times, or availability. These features ensure that users spend less time searching and more time participating in activities that fit their schedules and interests.
