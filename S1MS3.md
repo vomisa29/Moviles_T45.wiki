@@ -19,10 +19,8 @@
 
 <img alt="Modern Customer Empathy Map Brainstorm_20250822_114053_0000" src="https://github.com/user-attachments/assets/25681b4b-5164-4f2e-a17d-6bfcf6657054" />
 
-
 ### Empathy Map 2
-<img alt="Copia de Modern Customer Empathy Map Brainstorm" src="https://github.com/user-attachments/assets/0a80310f-591b-4854-939b-08da38fa330c" />
-
+<img alt="Copia de Modern Customer Empathy Map Brainstorm (1)" src="https://github.com/user-attachments/assets/f242e36f-790d-4d16-95d4-076598605f94" />
 
 ### Empathy Map 3
 
