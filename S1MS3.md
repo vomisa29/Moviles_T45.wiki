@@ -4,6 +4,8 @@
 <img alt="Brainstorming (1)" src="https://github.com/user-attachments/assets/d7b46822-09ea-4f81-b035-958932051e2c" />
 <img alt="convergencia" src="https://github.com/user-attachments/assets/022d361a-f28d-4116-aef9-42773cf59938" />
 
+***
+
 ## 2. Decision Process
 | Category | Ideas |
 |----------|-------|
@@ -12,6 +14,8 @@
 | **The Darling (Team’s Favorite)** | - Donation pickup service for scheduled free pickups <br> - AI chatbot for emergency guidance <br> - Breathing exercises feature for emergencies <br> - Panic button that contacts the brigade <br> - Smart emergency reporting system for universities |
 | **The Long Shot (Highly Ambitious but Impactful)** | - Microcontroller connectivity for sports facilities <br> - Users sending phone signals to microcontrollers <br> - Using a USB-C connection for additional data transfer <br> - Multi-category drop-off points for multiple donation types <br> - AI-powered recommendations for emergency situations |
 
+
+***
 
 ## 3. Empathy Maps
 
@@ -29,18 +33,17 @@
 
 ### Empathy Map 4
 
-
 ### Empathy Map 5
 
+***
+
 ## 4. Personas
-
-<img alt="Persona Moviles drawio" src="https://github.com/user-attachments/assets/0c398881-2b41-42f8-aaf0-0329a91114bd" />
-
 ### Persona 1
+<img alt="Persona Moviles drawio" src="https://github.com/user-attachments/assets/0c398881-2b41-42f8-aaf0-0329a91114bd" />
 
 ### Persona 2
 ### Persona 3
 
-
+***
 
 ## 5. Solution Description
