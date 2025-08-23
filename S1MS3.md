@@ -10,6 +10,7 @@ We began by setting up a collaborative virtual board on Lucidchart where all tea
 The emphasis at this stage was on **quantity over quality**. We explicitly agreed that no idea would be judged, criticized, or discarded during this phase. This rule was crucial for creating a safe space where creativity could flow freely. By removing the fear of rejection, participants felt comfortable proposing bold, unconventional, and even “wild” ideas that might not seem feasible at first glance but could inspire valuable directions later. 
 
 We also noticed that writing ideas independently before discussing them reduced groupthink—the tendency to conform to the first dominant idea that appears. Instead, every team member had the chance to bring their perspective without external influence. Once the board started filling up, the collection of ideas reflected the team’s diverse backgrounds, creativity, and problem-solving approaches.
+
 <img alt="Brainstorming (2)" src="https://github.com/user-attachments/assets/4d13d467-84ae-44f7-80df-e91de21e2cc6" />
 
 ***
@@ -32,13 +33,13 @@ In the final stage, we brought the top-voted ideas into a focused discussion and
 
 To guide this decision, we used four complementary criteria:
 
-* The Rational Choice: The idea that is the most logical, feasible, and practical to implement with our current resources and constraints.
+* **The Rational Choice:** The idea that is the most logical, feasible, and practical to implement with our current resources and constraints.
 
-* The Most Likely to Delight: The idea expected to have the greatest positive impact on user experience, making the solution truly valuable and engaging.
+* **The Most Likely to Delight:** The idea expected to have the greatest positive impact on user experience, making the solution truly valuable and engaging.
 
-* The Darling: The idea that the team is most passionate about—because motivation and excitement are crucial for driving a project forward.
+* **The Darling:** The idea that the team is most passionate about—because motivation and excitement are crucial for driving a project forward.
 
-* The Long Shot: A bold, innovative, or ambitious idea that might be difficult to implement but could yield breakthrough results if successful.
+* **The Long Shot:** A bold, innovative, or ambitious idea that might be difficult to implement but could yield breakthrough results if successful.
 
 | Category | Ideas |
 |----------|-------|
