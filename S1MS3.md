@@ -26,7 +26,7 @@
 
 ### Empathy Map 3
 
-<img width="1920" height="1080" alt="Empathy Map " src="https://github.com/user-attachments/assets/a990ca56-2568-4397-b184-c1a748bc7178" />
+<img alt="Empathy Map " src="https://github.com/user-attachments/assets/a990ca56-2568-4397-b184-c1a748bc7178" />
 
 
 ### Empathy Map 4
