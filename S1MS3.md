@@ -33,6 +33,8 @@
 
 ### Empathy Map 4
 
+![empathymap_PyS](https://github.com/user-attachments/assets/98968999-9ec4-4163-80a0-0e8b34221109)
+
 ### Empathy Map 5
 
 ***
@@ -42,6 +44,8 @@
 <img alt="Persona Moviles drawio" src="https://github.com/user-attachments/assets/0c398881-2b41-42f8-aaf0-0329a91114bd" />
 
 ### Persona 2
+![Persona PyS](https://github.com/user-attachments/assets/e0be9ed2-6a2c-40bc-9995-0dd9a16ce823)
+
 ### Persona 3
 
 ***
