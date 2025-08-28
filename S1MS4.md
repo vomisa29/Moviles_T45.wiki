@@ -1,24 +1,76 @@
-Business questions: 
-- Type Juan:<br>
-How many users book an event monthly?<br>
-What is the daily average of petitions done to the app?<br>
-How long in average does it take to log in to the app?<br>
-How many new downloads per month?<br>
-What is the most popular sport?<br>
-- Type 2:<br> 
-What is the rating of event organizers/sites?<br>
-What are the most booked places?<br>
-What is the rating of people that I am playing with?<br>
-- Type 3:<br>
-What is the least used feature?<br>
-What is the average time it takes to use any feature?->Describes a specific feature<br>
-Which core functionalities are the most used?<br>
-- Type 4:<br>
-What type of sports are the most requested py a specific user?->Targeted ads, Waze like<br>
-What spaces/courts are available for a given sport?->Promote businesses that are nearby<br>
-Which are the most requested sports in a given area?->Useful for the creation fo goverment programs.
+# 1. Description of Problem and Solution
+## Problem
+## Solution
 
+***
 
+# Analytics Persona
+***
+# Problems-Alternative-Solutions (PAS)
+
+| Index | Problem | Alternative | Solution |
+|-------|----------|-------------|----------|
+| 1 |  |  |  |
+| 2 |  |  |  |
+| 3 |  |  |  |
+| 4 |  |  |  |
+| 5 |  |  |  |
+| 6 |  |  |  |
+| 7 |  |  |  |
+| 8 |  |  |  |
+| 9 |  |  |  |
+| 10 |  |  |  |
+
+***
+
+# 4. Context Canvas
+
+***
+
+# 5. Business questions
+
+## Type Juan <br>
+* How many users book an event monthly?<br>
+> Why
+* What is the daily average of petitions done to the app?<br>
+> Why
+* How long in average does it take to log in to the app?<br>
+> Why
+* How many new downloads per month?<br>
+> Why
+* What is the most popular sport?<br>
+> Why
+
+## Type 2<br> 
+* What is the rating of event organizers/sites?<br>
+> Why
+* What are the most booked places?<br>
+> Why
+* What is the rating of people that I am playing with?<br>
+> Why
+
+## Type 3<br>
+* What is the least used feature?<br>
+> Why
+* What is the average time it takes to use any feature?->Describes a specific feature<br>
+> Why
+* Which core functionalities are the most used?<br>
+> Why
+
+## Type 4<br>
+* What type of sports are the most requested py a specific user?->Targeted ads, Waze like<br>
+> Why
+* What spaces/courts are available for a given sport?->Promote businesses that are nearby<br>
+> Why
+* Which are the most requested sports in a given area?->Useful for the creation fo goverment programs.
+> Why
+
+## Type *
+
+***
+# VD Map
+
+***
 
  
  
