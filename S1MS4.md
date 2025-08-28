@@ -4,9 +4,9 @@
 
 ***
 
-# Analytics Persona
+# 2. Analytics Persona
 ***
-# Problems-Alternative-Solutions (PAS)
+# 3. Problems-Alternative-Solutions (PAS)
 
 | Index | Problem | Alternative | Solution |
 |-------|----------|-------------|----------|
@@ -68,7 +68,7 @@
 ## Type *
 
 ***
-# VD Map
+# 6. VD Map
 
 ***
 
