@@ -10,8 +10,8 @@
 
 | Index | Problem | Alternative | Solution |
 |-------|----------|-------------|----------|
-| 1 |  |  |  |
-| 2 |  |  |  |
+| 1 | She finds it exhausting to constantly manage group chats and confirmations just to organize a single sports match. This wastes time and often results in incomplete teams or last-minute cancellations. | Keep using WhatsApp, Messenger, or similar platforms, but this often leads to confusion, unbalanced groups, and lack of commitment. | A sports scheduling app with smart filters (sport, skill level, time, location) and an integrated confirmation system that reduces cancellations and balances teams automatically. |
+| 2 | He has limited and unpredictable free time, which makes it difficult to commit to fixed schedules for sports matches. | Try to schedule games in advance, but frequent cancellations and rescheduling lead to frustration and wasted effort. | A flexible match system where users can join or leave games up to the last minute, with automatic player replacement to keep teams balanced. |
 | 3 |  |  |  |
 | 4 |  |  |  |
 | 5 |  |  |  |
