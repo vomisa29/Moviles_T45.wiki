@@ -28,6 +28,7 @@
 ***
 
 # 5. Business questions
+_Reminder: Falta 1 Tipo2 y 1 tipo 5_
 
 ## Type Juan <br>
 * How many users book an event monthly?<br>
