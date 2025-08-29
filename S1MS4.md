@@ -52,6 +52,8 @@ A mobile app that centralizes match organization by letting users filter by spor
 > Gives users information about potential teammates/opponents, improving trust.
 * What is the cancellation rate of players per event?<br>
 > Provides practical info to users so they can choose reliable matches.
+* What is the average skill level of the players in a match?<br>
+> Helps users find games that match their ability, ensuring balanced and enjoyable experiences.
 
 ## Type 3<br>
 * What is the least used feature?<br>
