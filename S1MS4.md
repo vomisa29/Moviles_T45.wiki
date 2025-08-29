@@ -34,7 +34,7 @@ To ensure quality and trust within the community, both players and event organiz
 ***
 
 # 4. Context Canvas
-<img alt="CC sportsApp drawio (1)" src="https://github.com/user-attachments/assets/6817d190-5456-4b87-b5de-681e22726b0f" />
+<img alt="CC sportsApp drawio (2)" src="https://github.com/user-attachments/assets/90b13a4a-a92e-4b3f-ad9d-82548e102f58" />
 ***
 
 # 5. Business questions
