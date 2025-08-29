@@ -1,6 +1,8 @@
 # 1. Description of Problem and Solution
 ## Problem
-People struggle to organize or join casual sports matches because coordination through chats and social media is messy, unreliable, and often leads to cancellations or unbalanced teams.
+Many people who enjoy group sports such as soccer, basketball, or volleyball struggle with a common issue: finding others to consistently play with. While some may have the occasional opportunity to join a casual game, maintaining regular matches is often difficult. This inconsistency prevents many from practicing their favorite sport as much as they would like, and it limits the sense of community and motivation that usually comes with team play. For casual players, the lack of a reliable group often means they go long stretches without playing at all.
+
+For more competitive or time-constrained players, the problem becomes even more pronounced. Those seeking matches with others at a similar skill level often find it difficult to organize balanced games, which can lead to frustrating mismatches. Meanwhile, people with limited free time face the risk of last-minute cancellations, leaving their scarce opportunities to play wasted. On the other hand, sports event organizers also face challenges, as making their events visible to a wider audience is not always easy—many tournaments and matches go unnoticed due to a lack of effective promotion. These combined challenges, ranging from inconsistent participation, unbalanced competition, unreliable schedules, and low event visibility, create barriers for both players and organizers who simply want to enjoy and grow the community around group sports.
 ## Solution
 A mobile app that centralizes match organization by letting users filter by sport, location, and skill level, while providing integrated confirmations, event feeds, and smart team balancing to ensure reliable and enjoyable games.
 
