@@ -30,49 +30,48 @@ A mobile app that centralizes match organization by letting users filter by spor
 ***
 
 # 5. Business questions
-_Reminder: Falta 1 Tipo2 y 1 tipo 5_
 
 ## Type Juan <br>
 * How many users book an event monthly?<br>
-> Why
+> It measures overall usage frequency, an internal stat for monitoring engagement and app performance.
 * What is the daily average of petitions done to the app?<br>
-> Why
+> Tracks how often the app is being queried/used, directly tied to system load and efficiency.
 * How long in average does it take to log in to the app?<br>
-> Why
+> Focuses on performance and response times, key telemetry for UX stability.
 * How many new downloads per month?<br>
-> Why
+> Purely statistical usage metric to track adoption trends.
 * What is the most popular sport?<br>
-> Why
+> This reflects an aggregated usage statistic (which sport is most selected), useful to monitor trends in app usage.
 
 ## Type 2<br> 
 * What is the rating of event organizers/sites?<br>
-> Why
+> Provides feedback directly to the user to choose reliable organizers/venues.
 * What are the most booked places?<br>
-> Why
+> Helps users decide where to play based on popularity.
 * What is the rating of people that I am playing with?<br>
-> Why
+> Gives users information about potential teammates/opponents, improving trust.
 * What is the cancellation rate of players per event?<br>
-> Why
+> Provides practical info to users so they can choose reliable matches.
 
 ## Type 3<br>
 * What is the least used feature?<br>
-> Why
+> Directly indicates which features could be removed or redesigned.
 * What is the average time it takes to use any feature?->Describes a specific feature<br>
-> Why
+> Shows usability and complexity of a specific feature, guiding redesign.
 * Which core functionalities are the most used?<br>
-> Why
+> Identifies essential features to prioritize or improve further.
 
 ## Type 4<br>
 * What type of sports are the most requested py a specific user?->Targeted ads, Waze like<br>
-> Why
+> Enables targeted ads or personalized offers, monetizable for sponsors.
 * What spaces/courts are available for a given sport?->Promote businesses that are nearby<br>
-> Why
+> Useful to promote specific businesses or partnerships with sport venues.
 * Which are the most requested sports in a given area?->Useful for the creation fo goverment programs.<br>
-> Why
+> Provides valuable aggregated data for governments or organizations to design programs.
 
 ## Type *
 * What is the long-term retention rate of users after their first match?<br>
-> why
+> It combines telemetry (usage data) with business insights (user retention), since the result affects UX, feature design, and business strategy simultaneously.
 
 ***
 # 6. VD Map
