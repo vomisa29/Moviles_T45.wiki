@@ -11,6 +11,9 @@ To ensure quality and trust within the community, both players and event organiz
 ***
 
 # 2. Analytics Persona
+![AnalyticsPersona](https://github.com/user-attachments/assets/72e2e52d-efd3-4696-a204-6f1ee2a9f05f)
+
+
 ***
 # 3. Problems-Alternative-Solutions (PAS)
 
