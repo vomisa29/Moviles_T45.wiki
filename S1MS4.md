@@ -85,8 +85,12 @@ To ensure quality and trust within the community, both players and event organiz
 
 ***
 # 6. VD Map
+<img alt="DV Map Moviles" src="https://github.com/user-attachments/assets/632491b4-a9ea-4082-acc8-6bfd56c18546" />
+URL: https://www.canva.com/design/DAGxeD1g1kE/MymhBJDsZxgm4Md67oBjeQ/view?utm_content=DAGxeD1g1kE&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h5b35c24080
 
-***
+
 
  
+
+
  
