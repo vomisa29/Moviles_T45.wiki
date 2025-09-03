@@ -1,3 +1,32 @@
+| Functional Scenarios List | Name |
+| -------- | --------- |
+| 1 | Attending to a match of the sport |
+| 2 | Starting to use the app, creating and account |
+| 3 | |
+| 4 | |
+| 5 | |
+| 6 | |
+| 7 | |
+| 8 | |
+| 9 | |
+| 10 | |
+
+| Quality Scenarios List | Name |
+| -------- | --------- |
+| 1 |  |
+| 2 |  |
+| 3 | |
+| 4 | |
+| 5 | |
+| 6 | |
+| 7 | |
+| 8 | |
+| 9 | |
+| 10 | |
+
+
+
+
 | Mini-Sprints | Page |
 | -------- | ------- |
 | MS1 | [[S1MS1]]  |
