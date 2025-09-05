@@ -1,3 +1,12 @@
+### Mini-Sprints Table 
+| Mini-Sprints | Page |
+| -------- | ------- |
+| MS1 | [[S1MS1]]  |
+| MS2 | [[S1MS2]]    |
+| MS3 | [[S1MS3]]    |
+| MS4 | [[S1MS4]]    |
+#Sprint 1 Content 
+
 # 1. Selected Problem And Proposed Solution 
 
 ## Selected Problem 
@@ -59,13 +68,3 @@
 | 8 | | | | |
 | 9 | | | | |
 | 10 | | | | |
-
-
-
-
-| Mini-Sprints | Page |
-| -------- | ------- |
-| MS1 | [[S1MS1]]  |
-| MS2 | [[S1MS2]]    |
-| MS3 | [[S1MS3]]    |
-| MS4 | [[S1MS4]]    |
