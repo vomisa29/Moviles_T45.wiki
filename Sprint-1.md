@@ -1,3 +1,37 @@
+# 1. Selected Problem And Proposed Solution 
+
+## Selected Problem 
+
+## Proposed Solution 
+
+### Revenue Model 
+
+### Value Proposal 
+
+# 2. PAS
+
+# 3. Context Canvas 
+
+# 4. Personas 
+
+# 5. Empathy Maps 
+
+# 6. Business Questions (BQs) 
+
+## Type 1 
+
+## Type 2 
+
+## Type 3
+
+## Type 4 
+
+## Type 5 
+
+# 7. VD Map 
+
+# 8. Functional Scenarios 
+
 | Functional Scenarios List | Name   | Persona | Scenario   | 
 | --- | ---------- | ------- | ------------------------------------- | 
 | 1                         | Attending to a match of the sport | Andrés, 28-year-old casual football player | I want to receive reminders and directions to the field, so that I can arrive on time and smoothly check in to play.                           | 
@@ -10,6 +44,8 @@
 | 8 | | | | 
 | 9 | | | | 
 | 10 | | | | 
+
+# 9. Quality Scenarios 
 
 | Quality Scenarios List | Name   | Quality attributes | App status and context    | Changes in the context     | System reaction                                                                                 |
 | ---- | ----------------- | ----------------- | ---------------------------------------------------- | ---------------------------------------------------------------- | ------------------------------------------------------- |
