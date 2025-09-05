@@ -6,41 +6,41 @@
 | MS3 | [[S1MS3]]    |
 | MS4 | [[S1MS4]]    |
 
-#Sprint 1 Content 
+# Sprint 1 Content 
 
-# 1. Selected Problem And Proposed Solution 
+## 1. Selected Problem And Proposed Solution 
 
-## Selected Problem 
+### Selected Problem 
 
-## Proposed Solution 
+### Proposed Solution 
 
 ### Revenue Model 
 
 ### Value Proposal 
 
-# 2. PAS
+## 2. PAS
 
-# 3. Context Canvas 
+## 3. Context Canvas 
 
-# 4. Personas 
+## 4. Personas 
 
-# 5. Empathy Maps 
+## 5. Empathy Maps 
 
-# 6. Business Questions (BQs) 
+## 6. Business Questions (BQs) 
 
-## Type 1 
+### Type 1 
 
-## Type 2 
+### Type 2 
 
-## Type 3
+### Type 3
 
-## Type 4 
+### Type 4 
 
-## Type 5 
+### Type 5 
 
-# 7. VD Map 
+## 7. VD Map 
 
-# 8. Functional Scenarios 
+## 8. Functional Scenarios 
 
 | Functional Scenarios List | Name   | Persona | Scenario   | 
 | --- | ---------- | ------- | ------------------------------------- | 
@@ -55,7 +55,7 @@
 | 9 | | | | 
 | 10 | | | | 
 
-# 9. Quality Scenarios 
+## 9. Quality Scenarios 
 
 | Quality Scenarios List | Name   | Quality attributes | App status and context    | Changes in the context     | System reaction                                                                                 |
 | ---- | ----------------- | ----------------- | ---------------------------------------------------- | ---------------------------------------------------------------- | ------------------------------------------------------- |
