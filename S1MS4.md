@@ -70,6 +70,8 @@ To ensure quality and trust within the community, both players and event organiz
 > Shows usability and complexity of a specific feature, guiding redesign.
 * Which core functionalities are the most used?<br>
 > Identifies essential features to prioritize or improve further.
+* What percentage of users drop off at each step of the match creation process?
+> Helps identify friction points in a core functionality, guiding UX improvements and feature prioritization.
 
 ## Type 4<br>
 * What type of sports are the most requested py a specific user?->Targeted ads, Waze like<br>
@@ -82,6 +84,8 @@ To ensure quality and trust within the community, both players and event organiz
 ## Type *
 * What is the long-term retention rate of users after their first match?<br>
 > It combines telemetry (usage data) with business insights (user retention), since the result affects UX, feature design, and business strategy simultaneously.
+* How does the average cancellation rate of players impact the long-term retention of event organizers?
+> Combines reliability metrics with retention insights, revealing how user trust and cancellations affect both engagement and business sustainability. 
 
 ***
 # 6. VD Map
