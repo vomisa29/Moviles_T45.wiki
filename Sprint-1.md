@@ -15,7 +15,6 @@
 | ---- | ----------------- | ----------------- | ---------------------------------------------------- | ---------------------------------------------------------------- | ------------------------------------------------------- |
 | 1                      | Reliable Match Confirmation | Reliability / Availability | A user has joined a match, and the system is waiting for enough confirmations to lock the event. | One or more players cancel last minute or fail to confirm.       | The app automatically notifies substitutes, rebalances teams, or reschedules to avoid cancellations. |
 | 2                      | Quick Match Discovery    | Performance / Usability | A user opens the app to look for a match filtered by location, sport type, and skill level. | The user applies multiple filters and expects results instantly. | The system queries the backend efficiently and returns results within 2 seconds.                  |
-
 | 3 | | | | |
 | 4 | | | | |
 | 5 | | | | |
