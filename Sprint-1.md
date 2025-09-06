@@ -24,6 +24,17 @@ To ensure quality and trust within the community, both players and event organiz
 
 ### Revenue Model 
 
+- **In-App Advertisement**  
+  - Interstitial ads shown when checking out the map or a new event.  
+  - Ads may also appear before registering for an event.  
+
+- **Freemium Model**  
+  - Users can pay a small monthly fee to remove ads.  
+
+- **Commission for a Service**  
+  - Tournaments that require paid registration for a cash prize.  
+  - The app collects a small fee per user registered.  
+
 ### Value Proposal 
 
 ## 2. Problems-Alternative-Solutions (PAS)
