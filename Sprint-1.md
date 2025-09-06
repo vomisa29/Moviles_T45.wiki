@@ -172,6 +172,19 @@ Athlo isn’t just about finding a game—it’s about creating a connected comm
 | 9 | | | | 
 | 10 | | | | 
 
+| Functional Scenarios List | Name                         | Persona                               | Action                                                                                       | System Response                                                                                         | Execution Context                                                                 |
+|---------------------------|------------------------------|---------------------------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------|
+| 1                         | Attending to a Match         | Andrés, 28-year-old casual football player | The user receives a notification, taps it to open directions, and checks in upon arrival.     | The system provides real-time navigation to the venue and confirms attendance on the match roster.       | The user wants to arrive on time and ensure his presence is recorded smoothly.    |
+| 2                         | Creating an Account          | Sofia, 23-year-old university student | The user signs up with email or social login, selects preferred sports, and sets a skill level. | The system registers the new account, stores preferences, and personalizes the home feed accordingly.    | The user wants to start discovering relevant matches right away.                  |
+| 3                         | Finding and Joining a Match  | Laura, 26-year-old amateur soccer player | The user opens the app, applies filters for location and skill, and selects an available match. | The system shows only non-full matches matching criteria, requests confirmation, and reserves her spot.  | The user wants to play nearby with balanced teams and without delays.             |
+| 4                         | Creating and Managing a Match| Carlos, 32-year-old tennis enthusiast | The user creates a match, invites friends, and opens it to public players if confirmations are missing. | The system updates the event in the database, sends invitations, and adds it to the discovery feed.      | The user wants to ensure his match happens as planned, even if friends don’t join.|
+| 5                         | Creating a New Sports Event  | Mariana, 30-year-old basketball organizer | The user taps "Create Event," fills out details like time, location, and restrictions.         | The system publishes the event, applies restrictions, and makes it visible to eligible players.          | The user wants to host an organized basketball session with the right participants.|
+| 6                         | Checking Out Another Profile | Diego, 25-year-old casual volleyball player | The user taps another player’s profile from a match or search results.                         | The system displays the profile, showing stats, badges, and availability (if public).                    | The user wants to know more about a potential teammate before joining a match.    |
+| 7 | | | | ||
+| 8 | | | | ||
+| 9 | | | | ||
+| 10 | | | | ||
+
 ## 9. Quality Scenarios 
 
 | Quality Scenarios List | Name   | Quality attributes | App status and context    | Changes in the context     | System reaction                                                                                 |
