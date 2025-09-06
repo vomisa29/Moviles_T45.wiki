@@ -32,8 +32,7 @@ To ensure quality and trust within the community, both players and event organiz
   - Users can pay a small monthly fee to remove ads.  
 
 - **Commission for a Service**  
-  - Tournaments that require paid registration for a cash prize.  
-  - The app collects a small fee per user registered.  
+  - When registering for tournaments that require paid registration for a cash prize, the app collects a small fee per user registered.  
 
 ### Value Proposal 
 
