@@ -86,6 +86,7 @@ To ensure quality and trust within the community, both players and event organiz
 
 ## 6. Business Questions (BQs) 
 
+> This reflects an aggregated usage statistic (which sport is most selected), useful to monitor trends in app usage.
 ## Type 1 <br>
 * How many users book an event monthly?<br>
 > It measures overall usage frequency, an internal stat for monitoring engagement and app performance.
@@ -93,10 +94,6 @@ To ensure quality and trust within the community, both players and event organiz
 > Tracks how often the app is being queried/used, directly tied to system load and efficiency.
 * How long in average does it take to log in to the app?<br>
 > Focuses on performance and response times, key telemetry for UX stability.
-* How many new downloads per month?<br>
-> Purely statistical usage metric to track adoption trends.
-* What is the most popular sport?<br>
-> This reflects an aggregated usage statistic (which sport is most selected), useful to monitor trends in app usage.
 
 ## Type 2<br> 
 * What is the rating of event organizers/sites?<br>
@@ -119,6 +116,8 @@ To ensure quality and trust within the community, both players and event organiz
 > Identifies essential features to prioritize or improve further.
 * What percentage of users drop off at each step of the match creation process?
 > Helps identify friction points in a core functionality, guiding UX improvements and feature prioritization.
+* What is the most popular sport?<br>
+> Knowing the most popular sport helps the business decide how to prioritize or redesign features
 
 ## Type 4<br>
 * What type of sports are the most requested py a specific user?->Targeted ads, Waze like<br>
@@ -127,6 +126,8 @@ To ensure quality and trust within the community, both players and event organiz
 > Useful to promote specific businesses or partnerships with sport venues.
 * Which are the most requested sports in a given area?->Useful for the creation fo goverment programs.<br>
 > Provides valuable aggregated data for governments or organizations to design programs.
+* How many new downloads per month?<br>
+> The number of new downloads reflects adoption trends, which is mainly marketing and external value data.
 
 ## Type 5
 * What is the long-term retention rate of users after their first match?<br>
