@@ -178,8 +178,8 @@ Athlo isn’t just about finding a game—it’s about creating a connected comm
 | 4 | Offline Event Access | Availability / Usability | A user has registered for a match and wants to check details before attending. | The user temporarily loses internet connection. | The app allows offline access to previously saved event details and syncs changes once reconnected. |
 | 5 | Accessible Match Booking     | Accessibility / Usability        | A visually impaired user is using the app with screen reader enabled to find and book a match. | The user navigates through match listings with screen reader, needing clear labels.     | The app provides accessible labels for all UI elements, supports gesture navigation, and confirms actions via voice feedback. |
 | 6 | Smooth Real-Time Notifications | Responsiveness / Performance / Usability | A user has multiple matches scheduled and relies on push notifications for reminders and updates. | Several notifications arrive at once while the user’s phone is low on battery.          | The app groups notifications, prioritizes urgent ones, and ensures quick delivery without freezing the UI or draining battery. |
-| 7 | | | | |
-| 8 | | | | |
+| 7  | Secure User Data Handling   | Security / Privacy                 | A user creates an account and shares personal data such as email, location, and preferences. | A malicious actor tries to access the database or intercept requests.                   | The app encrypts sensitive data, uses HTTPS, and rejects unauthorized access attempts with alerts in the logs. |
+| 8  | Scalable Match Discovery    | Scalability / Performance          | Many users open the app simultaneously during peak hours (e.g., evenings, weekends).    | The number of concurrent searches increases sharply.                                    | The system scales backend resources automatically and maintains response times under 3 seconds.          |
 | 9 | | | | |
 | 10 | | | | |
 
