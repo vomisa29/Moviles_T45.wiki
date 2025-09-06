@@ -151,8 +151,6 @@ Athlo isn’t just about finding a game—it’s about creating a connected comm
 * How does the average cancellation rate of players impact the long-term retention of event organizers?
 > Combines reliability metrics with retention insights, revealing how user trust and cancellations affect both engagement and business sustainability. 
 
-### Additional Business Questions
-
 ## 7. VD Map 
 
 ## 8. Functional Scenarios 
