@@ -128,7 +128,7 @@ Athlo isn’t just about finding a game—it’s about creating a connected comm
 ## Type 3<br>
 * What is the least used feature?<br>
 > Directly indicates which features could be removed or redesigned.
-* What is the average time it takes to use any feature?->Describes a specific feature<br>
+* What is the average time it takes to create and publish a new event in the app?
 > Shows usability and complexity of a specific feature, guiding redesign.
 * Which core functionalities are the most used?<br>
 > Identifies essential features to prioritize or improve further.
@@ -138,14 +138,12 @@ Athlo isn’t just about finding a game—it’s about creating a connected comm
 > Knowing the most popular sport helps the business decide how to prioritize or redesign features
 
 ## Type 4<br>
-* What type of sports are the most requested py a specific user?->Targeted ads, Waze like<br>
+* What type of sports are the most requested py a specific user?
 > Enables targeted ads or personalized offers, monetizable for sponsors.
-* What spaces/courts are available for a given sport?->Promote businesses that are nearby<br>
+* What spaces/courts are available for a given sport?
 > Useful to promote specific businesses or partnerships with sport venues.
-* Which are the most requested sports in a given area?->Useful for the creation fo goverment programs.<br>
+* Which are the most requested sports in a given area?
 > Provides valuable aggregated data for governments or organizations to design programs.
-* How many new downloads per month?<br>
-> The number of new downloads reflects adoption trends, which is mainly marketing and external value data.
 
 ## Type 5
 * What is the long-term retention rate of users after their first match?<br>
