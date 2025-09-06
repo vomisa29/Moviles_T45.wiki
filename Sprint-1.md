@@ -146,8 +146,8 @@ To ensure quality and trust within the community, both players and event organiz
 | 2                         | Starting to use the app, creating an account | Sofia, 23-year-old university student | I want to create an account quickly with my email or social login and set my sport preferences, so that I can start discovering matches relevant to me right away.         | 
 | 3                         | Finding and Joining a Match     | Laura, 26-year-old amateur soccer player |  I want to open the app, filter soccer matches nearby at my skill level, and join one that starts within the next two hours, so that I can play in balanced teams. | 
 | 4                         | Creating and Managing a Match   | Carlos, 32-year-old tennis enthusiast |  I want to create a match in the app, invite friends, and open it to other nearby players if they don’t confirm, so that I can ensure the match happens as planned. |
-| 5 | | | | 
-| 6 | | | | 
+| 5 | Creating a new sports event | | | 
+| 6 | Checking Out Another Profile | | | 
 | 7 | | | | 
 | 8 | | | | 
 | 9 | | | | 
