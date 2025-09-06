@@ -36,6 +36,24 @@ To ensure quality and trust within the community, both players and event organiz
 
 ### Value Proposal 
 
+#### Athlo – Play Smarter, Play Together
+
+Athlo makes it effortless to discover, join, and organize sports events—whether you’re looking for a casual pickup game, a competitive match, or a private gathering with friends.
+
+Forget the endless scrolling, confusing schedules, and last-minute dropouts. With real-time event discovery, smart player tools, and integrated scheduling features, Athlo ensures that sports planning is smooth, reliable, and social.
+
+##Key Benefits
+
+- *Smart Event Discovery* – Instantly find games near you based on your sport, location, skill level, and availability.
+
+- *Personalized Profiles & Recognition* – Showcase your skill level, achievements, and reputation with badges that build trust in the community.
+
+- *Organizer Tools That Work* – Set player limits, age or gender restrictions, and integrate directly with Google or Outlook calendars for seamless event management.
+
+- *Community Built on Trust* – Ratings, reviews, and secure profiles ensure reliable experiences and reduce no-shows.
+
+Athlo isn’t just about finding a game—it’s about creating a connected community of players and organizers who can focus less on planning and more on playing.
+
 ## 2. Problems-Alternative-Solutions (PAS)
 | Index | Problem | Alternative | Solution |
 |-------|----------|-------------|----------|
