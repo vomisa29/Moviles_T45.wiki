@@ -22,6 +22,8 @@ The proposed solution is a mobile app designed to connect players and organizers
 
 To ensure quality and trust within the community, both players and event organizers are rated: players on their sportsmanship and reliability, and organizers on the quality of their events. Events can be customized with requirements such as a minimum player rating, a targeted skill level (e.g., beginners or advanced), and maximum capacity. Beyond search and filtering tools for event features, players can also earn digital badges for participating in certain games or achieving specific goals, adding a layer of motivation and recognition. Importantly, the app empowers not only professional organizers but also everyday players to create and promote their own events, making it easier for anyone to start or grow a sports community.
 
+***
+
 ### Revenue Model 
 
 - **In-App Advertisement**  
@@ -185,4 +187,6 @@ Url: https://www.canva.com/design/DAGxeD1g1kE/JjzyBUeYPzKgjvOs15QqVw/edit?utm_co
 | 9 | Using the app without an stable Internet connection. | Eventual Connectivity | A user has oppened the app and tries to search for available matches while ther is no stable Internet Connection. | The user tries to search for available matches. | The system attempts to execute the query, if its unable then it notifies the user and queues the petition. |
 | 10 | Quering the app. | Latency, Performance | The app is connected to the internet and is not under pressure. | The user does a query(ej: search for nearby matches.) | The app responds in less than a second, f it unable it notifies the user. |
 
+## 9. Ethical Video
+Click [here](https://uniandes-my.sharepoint.com/:v:/g/personal/d_castillop_uniandes_edu_co/ERPwhply3PxDjewL1sPzlO0B19a05kmv2p0x8y8qjWG6HA?e=diN1yV) to watch our ethical video!
 
