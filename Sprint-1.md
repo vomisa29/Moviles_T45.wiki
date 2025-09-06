@@ -42,7 +42,7 @@ Athlo makes it effortless to discover, join, and organize sports events—whethe
 
 Forget the endless scrolling, confusing schedules, and last-minute dropouts. With real-time event discovery, smart player tools, and integrated scheduling features, Athlo ensures that sports planning is smooth, reliable, and social.
 
-## Key Benefits
+#### Key Benefits
 
 - *Smart Event Discovery* – Instantly find games near you based on your sport, location, skill level, and availability.
 
