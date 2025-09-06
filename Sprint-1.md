@@ -152,6 +152,8 @@ Athlo isn’t just about finding a game—it’s about creating a connected comm
 > Combines reliability metrics with retention insights, revealing how user trust and cancellations affect both engagement and business sustainability. 
 
 ## 7. VD Map 
+<img alt="DV Map Moviles" src="https://github.com/user-attachments/assets/76962cbb-9747-41dd-be12-e93a0c90cf7a" />
+Url: https://www.canva.com/design/DAGxeD1g1kE/JjzyBUeYPzKgjvOs15QqVw/edit?utm_content=DAGxeD1g1kE&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
 ## 8. Functional Scenarios 
 
@@ -180,7 +182,7 @@ Athlo isn’t just about finding a game—it’s about creating a connected comm
 | 6 | Smooth Real-Time Notifications | Responsiveness / Performance / Usability | A user has multiple matches scheduled and relies on push notifications for reminders and updates. | Several notifications arrive at once while the user’s phone is low on battery.          | The app groups notifications, prioritizes urgent ones, and ensures quick delivery without freezing the UI or draining battery. |
 | 7  | Secure User Data Handling   | Security / Privacy                 | A user creates an account and shares personal data such as email, location, and preferences. | A malicious actor tries to access the database or intercept requests.                   | The app encrypts sensitive data, uses HTTPS, and rejects unauthorized access attempts with alerts in the logs. |
 | 8  | Scalable Match Discovery    | Scalability / Performance          | Many users open the app simultaneously during peak hours (e.g., evenings, weekends).    | The number of concurrent searches increases sharply.                                    | The system scales backend resources automatically and maintains response times under 3 seconds.          |
-| 9 | | | | |
-| 10 | | | | |
+| 9 | Using the app without an stable Internet connection. | Eventual Connectivity | A user has oppened the app and tries to search for available matches while ther is no stable Internet Connection. | The user tries to search for available matches. | The system attempts to execute the query, if its unable then it notifies the user and queues the petition. |
+| 10 | Quering the app. | Latency, Performance | The app is connected to the internet and is not under pressure. | The user does a query(ej: search for nearby matches.) | The app responds in less than a second, f it unable it notifies the user. |
 
 
