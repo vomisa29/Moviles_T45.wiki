@@ -159,19 +159,6 @@ Athlo isn’t just about finding a game—it’s about creating a connected comm
 
 ## 8. Functional Scenarios 
 
-| Functional Scenarios List | Name   | Persona | Scenario   | 
-| --- | ---------- | ------- | ------------------------------------- | 
-| 1                         | Attending to a match of the sport | Andrés, 28-year-old casual football player | I want to receive reminders and directions to the field, so that I can arrive on time and smoothly check in to play.                           | 
-| 2                         | Starting to use the app, creating an account | Sofia, 23-year-old university student | I want to create an account quickly with my email or social login and set my sport preferences, so that I can start discovering matches relevant to me right away.         | 
-| 3                         | Finding and Joining a Match     | Laura, 26-year-old amateur soccer player |  I want to open the app, filter soccer matches nearby at my skill level, and join one that starts within the next two hours, so that I can play in balanced teams. | 
-| 4                         | Creating and Managing a Match   | Carlos, 32-year-old tennis enthusiast |  I want to create a match in the app, invite friends, and open it to other nearby players if they don’t confirm, so that I can ensure the match happens as planned. |
-| 5 | Creating a new sports event | | | 
-| 6 | Checking Out Another Profile | | | 
-| 7 | | | | 
-| 8 | | | | 
-| 9 | | | | 
-| 10 | | | | 
-
 | Functional Scenarios List | Name                         | Persona                               | Action                                                                                       | System Response                                                                                         | Execution Context                                                                 |
 |---------------------------|------------------------------|---------------------------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------|
 | 1                         | Attending to a Match         | Andrés, 28-year-old casual football player | The user receives a notification, taps it to open directions, and checks in upon arrival.     | The system the adress for the venue and confirms assitance.       | The user wants to arrive on time and ensure his presence is recorded smoothly.    |
