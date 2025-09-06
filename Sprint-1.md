@@ -135,7 +135,7 @@ To ensure quality and trust within the community, both players and event organiz
 * How does the average cancellation rate of players impact the long-term retention of event organizers?
 > Combines reliability metrics with retention insights, revealing how user trust and cancellations affect both engagement and business sustainability. 
 
-### Aditional Business Questions
+### Additional Business Questions
 
 ## 7. VD Map 
 
