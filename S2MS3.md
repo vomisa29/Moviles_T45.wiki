@@ -17,3 +17,10 @@
 |Juan Camilo Ibáñez|Kotlin - Main Page|Kotlin - User Profile Page|
 
 * We made another GitHub project for the Kotlin implementation which is found here: [Kotlin Repo](https://github.com/dalu09/Kotlin-App)
+## Implemented Views 
+### Flutter 
+
+#### Entry Page 
+#### Main Page 
+#### Login 
+#### Register 
