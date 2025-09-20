@@ -18,7 +18,7 @@ Text: Open Sans
 We'll use icons and placeholders that follow material design 3 (modern apps).
 
 Our app's official name and logo:
-<alt="Logo_app_SportLink" src="https://github.com/user-attachments/assets/4473357f-2a1d-4cc6-bba6-592540008ffd" />
+<img alt="Logo_app_SportLink" src="https://github.com/user-attachments/assets/4473357f-2a1d-4cc6-bba6-592540008ffd" />
 
 ## UI Protoype
 
