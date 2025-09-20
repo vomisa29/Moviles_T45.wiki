@@ -15,3 +15,5 @@
 |Danna Lucía Castillo|Kotlin - Entry Page|Kotlin - Events Page|
 |Juan David Valencia|Kotlin - Login Page|Kotlin - Register Page|
 |Juan Camilo Ibáñez|Kotlin - Main Page|Kotlin - User Profile Page|
+
+* We made another GitHub project for Kotlins which is found here: [Kotlin Repo](https://github.com/dalu09/Kotlin-App)
