@@ -23,7 +23,7 @@
 #### Entry Page 
 <img width="430" height="958" alt="image" src="https://github.com/user-attachments/assets/be73595c-5c76-4d3f-a92b-999380314596" />
 
-***
+*
 
 Buttons were added for navigation between all views implemented.
 
