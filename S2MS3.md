@@ -16,12 +16,13 @@
 |Juan David Valencia|Kotlin - Login Page|Kotlin - Register Page|
 |Juan Camilo Ibáñez|Kotlin - Main Page|Kotlin - User Profile Page|
 
-* We made another GitHub project for the Kotlin implementation which is found here: [Kotlin Repo](https://github.com/dalu09/Kotlin-App)
+* We made another GitHub project for the Kotlin implementation, which is found here: [Kotlin Repo](https://github.com/dalu09/Kotlin-App)
 ## Implemented Views 
 ### Flutter 
 
 #### Entry Page 
 <img width="430" height="958" alt="image" src="https://github.com/user-attachments/assets/be73595c-5c76-4d3f-a92b-999380314596" />
+Buttons were added for navigation between all views implemented.
 
 #### Main Page 
 <img width="432" height="960" alt="image" src="https://github.com/user-attachments/assets/2152db25-4f84-4a21-b120-d13acf5c86f0" />
