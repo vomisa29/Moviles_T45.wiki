@@ -25,13 +25,13 @@
 
 ***
 # 4. Implemented Features
-| Feature | View | Description | Platform |
-| -------- | ------- | ------- | ------- | 
-|  |  |  |  | 
-|  |  |  |  |  
-|  |  |  |  |  
-|  |  |  |  |  
-|  |  |  |  |  
+| Feature | View | Description | Characteristics | Platform |
+| -------- | ------- | ------- | ------- | ------- | 
+|  |  |  |  |  |  
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
 
 ***
 # 5. Ethics Video
