@@ -7,7 +7,7 @@
 # 1. Business Questions
 | Business Question | Type | Rationale | View | By |
 | -------- | ------- | ------- | ------- | ------- |
-|  |  |  |  |  |
+| How long does it take to log into the app? | 1 | It helps identify potencial issues in the Login process. | Login | Pablo M |
 |  |  |  |  |  |
 |  |  |  |  |  |
 |  |  |  |  |  |
@@ -27,7 +27,7 @@
 # 4. Implemented Features
 | Feature | View | Description | Characteristics | Platform |
 | -------- | ------- | ------- | ------- | ------- | 
-|  |  |  |  |  |  
+| User autenthication | Login | Allows the user to login. | Requires the correct user name and password. | Flutter |  
 |  |  |  |  |  |
 |  |  |  |  |  |
 |  |  |  |  |  |
