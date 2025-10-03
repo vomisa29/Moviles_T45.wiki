@@ -9,7 +9,7 @@
 | -------- | ------- | ------- | ------- | ------- |
 | How long does it take to log into the app? | 1 | It helps identify potencial issues in the Login process. | Login | Pablo M |
 | How many users book at least an event monthly? | 1 | It measures usage frequency and engagement. Pure telemetry, internal monitoring. | Event Detail (Reserve button) | Lucia Castillo |
-|  |  |  |  |  |
+| Which are the most requested sports in a given area? | 4 | It helps us identify the most recurrent places where users book an event (geospacial). | Main | Juan C. Ibáñez |
 |  |  |  |  |  |
 |  |  |  |  |  |
 
@@ -31,8 +31,8 @@
 | Feature | View | Description | Characteristics | Platform |
 | -------- | ------- | ------- | ------- | ------- | 
 | User autenthication | Login | Allows the user to login. | User Authentication | Flutter and Kotlin |  
-| Nearby events | Main Page | Show nearby events based on user location. | Context-aware feature (sort based on user location) / Uses phone sensors (GPS) | Kotlin |
-|  |  |  |  |  |
+| Nearby events | Main Page | Show nearby events based on user location. | Context-aware feature (sort based on user location) / Uses phone sensors (GPS) | Flutter and Kotlin |
+| Event Detail (Reserve / Join / Cancel / Rate) | Event detail | Allows the user to consult specific sport events given a venue | Event CRUD | Kotlin |
 |  |  |  |  |  |
 |  |  |  |  |  |
 
