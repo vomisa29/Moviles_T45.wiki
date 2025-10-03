@@ -8,7 +8,7 @@
 | Business Question | Type | Rationale | View | By |
 | -------- | ------- | ------- | ------- | ------- |
 | How long does it take to log into the app? | 1 | It helps identify potencial issues in the Login process. | Login | Pablo M |
-| How many users book at least an event monthly? | 1 | It measures usage frequency and engagement. Pure telemetry, internal monitoring. | Event Detail (Reserve button triggers booking) | Lucia Castillo |
+| How many users book at least an event monthly? | 1 | It measures usage frequency and engagement. Pure telemetry, internal monitoring. | Event Detail (Reserve button) | Lucia Castillo |
 |  |  |  |  |  |
 |  |  |  |  |  |
 |  |  |  |  |  |
