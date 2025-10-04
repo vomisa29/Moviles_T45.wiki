@@ -33,7 +33,7 @@
 | User autenthication | Login | Allows the user to login. | User Authentication | Flutter and Kotlin |  
 | Nearby events | Main Page | Show nearby events based on user location. | Context-aware feature (sort based on user location) / Uses phone sensors (GPS) | Flutter and Kotlin |
 | User profile tab (GET) | Profile page | Allows the user to consult its information (username, sports, rating, bio, booked events and posted events) | This feature directly connects to the backend to retrieve information about the logged user | Kotlin |
-|  |  |  |  |  |
+| User Registration  | SIgnup/Create Account | Allows user to create a user with email and password and then to create the account with username, prefered sports and description to then register it all in the database  | User Registration connected to Firebase | Kotlin |
 |  |  |  |  |  |
 
 ***
