@@ -9,7 +9,7 @@
 | -------- | ------- | ------- | ------- | ------- |
 | How long does it take to log into the app? | 1 | It helps identify potencial issues in the Login process. | Login | Pablo M |
 | How many users book at least an event monthly? | 1 | It measures usage frequency and engagement. Pure telemetry, internal monitoring. | Event Detail (Reserve button) | Lucia Castillo |
-| Which are the most requested sports in a given area? | 4 | It helps us identify the most recurrent places where users book an event (geospacial). | Main | Juan C. Ibáñez |
+| What is my average rating given by other players? | 2 | It helps the user see and evaluate its impact on booked and/or assisted matches. It is also a metric to define if a user should be punished. | Profile | Juan C. Ibáñez |
 |  |  |  |  |  |
 |  |  |  |  |  |
 
