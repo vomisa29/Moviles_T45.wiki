@@ -126,6 +126,8 @@ Athlo isn’t just about finding a game—it’s about creating a connected comm
 > Provides practical info to users so they can choose reliable matches.
 * What is the average skill level of the players in a match?<br>
 > Helps users find games that match their ability, ensuring balanced and enjoyable experiences.
+* What is my average rating given by other players?
+> Allows users to view the feedback others have provided on their profile, helping them understand their reputation and reliability within the community.
 
 ## Type 3<br>
 * What is the least used feature?<br>
