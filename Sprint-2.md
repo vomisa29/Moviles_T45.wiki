@@ -32,7 +32,7 @@
 | -------- | ------- | ------- | ------- | ------- | 
 | User autenthication | Login | Allows the user to login. | User Authentication | Flutter and Kotlin |  
 | Nearby events | Main Page | Show nearby events based on user location. | Context-aware feature (sort based on user location) / Uses phone sensors (GPS) | Flutter and Kotlin |
-| Event Detail (Reserve / Join / Cancel / Rate) | Event detail | Allows the user to consult specific sport events given a venue | Event CRUD | Kotlin |
+| User profile tab (GET) | Profile page | Allows the user to consult its information (username, sports, rating, bio, booked events and posted events) | This feature directly connects to the backend to retrieve information about the logged user | Kotlin |
 |  |  |  |  |  |
 |  |  |  |  |  |
 
