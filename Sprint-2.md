@@ -32,7 +32,7 @@
 
 Para ver diagrama mejor: https://drive.google.com/file/d/1KbshvVc_n5HJcnQhMTnEWoxuztlfBrjn/view?usp=sharing
 
-### 3.2.2 Repository Pattern
+### Patterns used
 
 ***
 # 4. Implemented Features
