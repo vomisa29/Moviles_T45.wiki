@@ -70,4 +70,4 @@ Para ver diagrama mejor: https://drive.google.com/file/d/1KbshvVc_n5HJcnQhMTnEWo
 ***
 # 5. Ethics Video
 
-https://drive.google.com/file/d/1_dvP_Xy9Gia-nNh1RYQuel_LifjrmqTX/view?usp=sharing
+https://uniandes-my.sharepoint.com/:v:/g/personal/d_castillop_uniandes_edu_co/EY65VBFN7d5GsaXwv9vrjgcBUaT1r_ZS4_nWBmK3ZcDWCA?e=ng864y
