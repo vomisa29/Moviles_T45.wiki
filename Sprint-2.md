@@ -25,7 +25,7 @@
 ## 3.2 kotlin
 ### 3.2.1 High-Level Architecture Diagram
 
-<img width="2933" height="1990" alt="diagrama6" src="https://github.com/user-attachments/assets/80ad8682-af09-4888-a529-b23dd2ae75e0" />
+<img width="1900" height="1300" alt="diagrama6" src="https://github.com/user-attachments/assets/80ad8682-af09-4888-a529-b23dd2ae75e0" />
 
 Para ver diagrama mejor: https://drive.google.com/file/d/1KbshvVc_n5HJcnQhMTnEWoxuztlfBrjn/view?usp=sharing
 
