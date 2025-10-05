@@ -11,7 +11,7 @@
 | How many users book at least an event monthly? | 1 | It measures usage frequency and engagement. Pure telemetry, internal monitoring. | Event Detail (Reserve button) | Lucia Castillo |
 | What is my average rating given by other players? | 2 | It helps the user see and evaluate its impact on booked and/or assisted matches. It is also a metric to define if a user should be punished. | Profile | Juan C. Ibáñez |
 | How long does it take to Sign up into the app? | 1 | It helps to identify problems during the registration process  | Signup | Juan David Valencia |
-| What are the most booked venues? | 2 | It helps users and organizers to plan their events according to the places other users like the most or are the most accessible. |  |  |
+| What is the daily average of petitions done to the app? | 1 | This allows developers to measure how much activity the app is getting and see usage trends | Login, Register, Main View | Juan Camilo Beltran |
 
 
 ***
