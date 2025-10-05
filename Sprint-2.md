@@ -25,6 +25,11 @@ This analytics pipeline shows how user data flows through the SportLink ecosyste
 # 3. Architectural Design
 
 ## 3.1 Flutter
+### Component Diagram
+
+![Componentes Moviles Sprint2](https://github.com/user-attachments/assets/99b57904-6cdc-462c-9a8a-858678678f33)
+
+### Layer Diagram
 
 ### Patterns used
 
