@@ -69,3 +69,5 @@ Para ver diagrama mejor: https://drive.google.com/file/d/1KbshvVc_n5HJcnQhMTnEWo
 
 ***
 # 5. Ethics Video
+
+https://drive.google.com/file/d/1_dvP_Xy9Gia-nNh1RYQuel_LifjrmqTX/view?usp=sharing
