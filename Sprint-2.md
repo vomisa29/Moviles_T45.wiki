@@ -36,10 +36,10 @@ Para ver diagrama mejor: https://drive.google.com/file/d/1KbshvVc_n5HJcnQhMTnEWo
 
 | Patrón | Propósito Principal | Implementación Específica en el Proyecto |
 |---|---|---|
-| **MVVM (Arquitectónico)** | Separa la lógica de la UI (Vista) de la lógica de negocio (ViewModel), usando el Modelo para gestionar los datos. | La estructura completa del proyecto: **View**: Fragments y MainActivity. **ViewModel**: Clases ViewModel (ej. *SignupViewModel*). **Model**: Repositorios (*AuthRepository*, *EventRepository*) y las clases de datos (*User*, *Event*). |
-| **Observer Pattern** | Permite que un objeto (el observador) se suscriba y sea notificado de los cambios de estado de otro objeto (el sujeto). | Los **Fragments** (observadores) usan el método *.observe()* en los objetos **LiveData** (sujetos) que son expuestos por los **ViewModels**. |
-| **Repository Pattern** | Media entre el dominio y las capas de mapeo de datos, proveyendo una abstracción de la fuente de datos. | Las clases **AuthRepository** y **EventRepository** que centralizan y abstraen todo el acceso a los datos de Firebase (Auth y Firestore). |
-| **Façade Pattern** | Proporciona una interfaz unificada y simplificada a un subsistema más complejo. | El **AuthRepository** actúa como una fachada que simplifica las complejas llamadas del SDK de Firebase en métodos simples y directos (ej. *createUserInAuth*, *signIn*). |
+| **MVVM (Arquitectónico)** | Separa la lógica de la UI (Vista) de la lógica de negocio (ViewModel), usando el Modelo para gestionar los datos. | La estructura completa del proyecto: **View**: Fragments y MainActivity. ViewModel: Clases ViewModel (SignupViewModel). Model: Repositorios (AuthRepository, EventRepository) y las clases de datos (*User*, *Event*). |
+| **Observer Pattern** | Permite que un objeto (el observador) se suscriba y sea notificado de los cambios de estado de otro objeto (el sujeto). | Los Fragments(observadores) usan el método .observe() en los objetos LiveData (sujetos) que son expuestos por los ViewModels. |
+| **Repository Pattern** | Media entre el dominio y las capas de mapeo de datos, proveyendo una abstracción de la fuente de datos. | Las clases AuthRepository y EventRepository que centralizan y abstraen todo el acceso a los datos de Firebase (Auth y Firestore). |
+| **Façade Pattern** | Proporciona una interfaz unificada y simplificada a un subsistema más complejo. | El AuthRepository actúa como una fachada que simplifica las complejas llamadas del SDK de Firebase en métodos simples y directos (createUserInAuth, signIn). |
 
 ***
 # 4. Implemented Features
