@@ -30,6 +30,8 @@ This analytics pipeline shows how user data flows through the SportLink ecosyste
 ![Componentes Moviles Sprint2](https://github.com/user-attachments/assets/99b57904-6cdc-462c-9a8a-858678678f33)
 
 ### Layer Diagram
+<img width="728" height="471" alt="layer" src="https://github.com/user-attachments/assets/4b1342bc-655e-46b2-aad6-17624144f79e" />
+
 
 ### Patterns used
 
