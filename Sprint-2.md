@@ -30,9 +30,9 @@ This analytics pipeline shows how user data flows through the SportLink ecosyste
 
 | Pattern | Main Purpose | Specific Implementation in the Project |
 |---|---|---|
-| **MVVM (Architectural)** | Separates the UI logic (View) from the business logic (ViewModel), using the Model to manage data. | The entire project structure: **View**: Fragments & MainActivity. ViewModel: ViewModel classes (SignupViewModel). Model: Repositories (AuthRepository, EventRepository) and data classes (*User*, *Event*). |
-| **Repository Pattern** | Mediates between the domain and data mapping layers, providing an abstraction of the data source. | The AuthRepository and EventRepository classes that centralize and abstract all data access to Firebase (Auth & Firestore). |
-| **DTO Pattern** | Provides a unified and simplified interface to a more complex subsystem. | The AuthRepository acts as a façade that simplifies the complex calls of the Firebase SDK into simple and direct methods (createUserInAuth, signIn). |
+| **MVVM (Architectural)** | Separates the UI logic (View) from the business logic (ViewModel), using the Model to manage data. | The project was structured around these 3 layers. **Presentation** folder for views and widgets, **Viewmodels** folder for viewmodels, one class for each view, **Domain** for domain elements like entities and abstract repositories and finally **Data** for DTOs, mappers, data sources and repositorie implementations. |
+| **Repository Pattern** | abstracts all data operations, providing a clean interface between the domain and data layers. It centralizes data access logic, allowing the app to retrieve and manipulate data without knowing whether it comes from Firestore, cache, or another source. | Abstract Repository classes and implementations were created for Venue and Event classes, as well as their respective Firestore implementations, this facilitates adding other data sources in the future. |
+| **DTO Pattern** | It isolates how data is represented and transferred between Firestore and the domain layer, ensuring that external data formats never leak into the core business logic. It standardizes communication between layers, simplifying serialization, deserialization, and data validation. | DTO and mapper classes were created for Event and Venue to communicate domain and data layers. |
 
 
 ## 3.2 kotlin
