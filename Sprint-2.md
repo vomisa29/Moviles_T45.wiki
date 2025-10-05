@@ -18,6 +18,9 @@
 
 # 2. Analytics Pipeline
 
+<img alt="pipeline" src="https://github.com/user-attachments/assets/ff4e1d6f-4320-43fe-9677-f2483eefa255" />
+
+
 ***
 # 3. Architectural Design
 ## 3.1 Flutter
