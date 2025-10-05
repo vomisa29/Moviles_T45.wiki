@@ -26,6 +26,15 @@ This analytics pipeline shows how user data flows through the SportLink ecosyste
 
 ## 3.1 Flutter
 
+### Patterns used
+
+| Pattern | Main Purpose | Specific Implementation in the Project |
+|---|---|---|
+| **MVVM (Architectural)** | Separates the UI logic (View) from the business logic (ViewModel), using the Model to manage data. | The entire project structure: **View**: Fragments & MainActivity. ViewModel: ViewModel classes (SignupViewModel). Model: Repositories (AuthRepository, EventRepository) and data classes (*User*, *Event*). |
+| **Repository Pattern** | Mediates between the domain and data mapping layers, providing an abstraction of the data source. | The AuthRepository and EventRepository classes that centralize and abstract all data access to Firebase (Auth & Firestore). |
+| **DTO Pattern** | Provides a unified and simplified interface to a more complex subsystem. | The AuthRepository acts as a façade that simplifies the complex calls of the Firebase SDK into simple and direct methods (createUserInAuth, signIn). |
+
+
 ## 3.2 kotlin
 
 <img alt="diagrama6" src="https://github.com/user-attachments/assets/80ad8682-af09-4888-a529-b23dd2ae75e0" />
