@@ -4,14 +4,13 @@
 
 ## The Team
 
-| Name | GitHub User | Platform |
-| -------- | ------- | ------ |
-| Juan Camilo Beltrán | Juancabel   | Flutter |
-| Danna Lucia Castillo | dalu09   | Kotlin |
-| Pablo Méndez | Vomisa29  | Flutter |
-| David Santiago Gomez | Santigogo   | Flutter |
-| Juan Camilo Ibáñez| Juancibanez | Kotlin|
-| Juan David Valencia | Juanvalencia112 | Kotlin |
+| Name | GitHub User | Platform |Login|
+| -------- | ------- | ------ | ------ | 
+| Juan Camilo Beltrán | Juancabel | Flutter | jc.beltrang1 |
+| Danna Lucia Castillo | dalu09 | Kotlin | d.castillop |
+| Pablo Méndez | Vomisa29 | Flutter | p.mendezm |
+| Juan Camilo Ibáñez| Juancibanez | Kotlin| j.ibanez |
+| Juan David Valencia | Juanvalencia112 | Kotlin | j.valenciam |
 
 ## Sprints 
 
