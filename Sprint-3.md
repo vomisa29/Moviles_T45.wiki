@@ -40,7 +40,8 @@
 
 Firestore's built-in caching mechanism to provide offline capabilities. This is an automatic, cache-first strategy where:<br>
 1.Online: Event data fetched from Firestore is automatically stored in a local cache on the device.
-<br>2.Offline: If the device loses connectivity, the app transparently serves the data from this local cache, ensuring the user can still view previously loaded events.
+<br>2.Offline: If the device loses connectivity, the app transparently serves the data from this local cache, ensuring the user can still view previously loaded events.<br>
+* This functionality is capped to a max of 25 displayed events to keep the memory of running out and displaying the information faster on offline contexts.
 
 ### Pantalla x
 
@@ -52,6 +53,7 @@ Firestore's built-in caching mechanism to provide offline capabilities. This is 
 
 # 4. Multi-threading strategies
 
+Sport Link's search feature implements multi-threading using Kotlin Coroutines integrated with the Android Architecture Components. When the user navigates to the search screen, a request to fetch events is launched within the viewModelScope. This automatically moves the time-consuming network operation off the main UI thread, preventing the interface from freezing. The suspend function in our EventServiceAdapter then uses await() from the firebase-firestore-ktx library to asynchronously query the database without blocking any threads. Once the data is retrieved, LiveData safely posts the results back to the main thread, where the UI is updated to display the list of events. This ensures a responsive user experience by handling all data fetching and processing in the background.
 
 ***
 
