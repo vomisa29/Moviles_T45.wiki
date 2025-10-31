@@ -38,7 +38,9 @@
 
 ![Imagen de WhatsApp 2025-10-30 a las 23 59 12_d73a83e7](https://github.com/user-attachments/assets/a64fe365-5abf-4406-a322-1c53bd6df496)
 
-Firestore's built-in caching mechanism to provide offline capabilities. This is an automatic, cache-first strategy where:1.Online: Event data fetched from Firestore is automatically stored in a local cache on the device.2.Offline: If the device loses connectivity, the app transparently serves the data from this local cache, ensuring the user can still view previously loaded events.
+Firestore's built-in caching mechanism to provide offline capabilities. This is an automatic, cache-first strategy where:<br>
+1.Online: Event data fetched from Firestore is automatically stored in a local cache on the device.
+<br>2.Offline: If the device loses connectivity, the app transparently serves the data from this local cache, ensuring the user can still view previously loaded events.
 
 ### Pantalla x
 
