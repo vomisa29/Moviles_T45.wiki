@@ -1,6 +1,54 @@
-| Mini-Sprints | Page |
-| -------- | ------- |
-| MS1 | [[S3MS1]]  |
-| MS2 | [[S3MS2]]    |
-| MS3 | [[S3MS3]]    |
-| MS4 | [[S3MS4]]    |
+# 1. Implemented Features
+| Feature | View | Description | Characteristics | Platform |
+| -------- | ------- | ------- | ------- | ------- | 
+| User autenthication | Login | Allows the user to login. | User Authentication | Flutter and Kotlin |  
+| Nearby events | Main Page | Show nearby events based on user location. | Context-aware feature (sort based on user location) / Uses phone sensors (GPS) | Flutter and Kotlin |
+| User profile tab (GET) | Profile page | Allows the user to consult its information (username, sports, rating, bio, booked events and posted events) | This feature directly connects to the backend to retrieve information about the logged user | Kotlin |
+| User Registration  | SIgnup/Create Account | Allows user to create a user with email and password and then to create the account with username, prefered sports and description to then register it all in the database  | User Registration connected to Firebase | Kotlin |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+
+***
+
+# 2. Business Questions
+| Business Question | Type | Rationale | View | By |
+| -------- | ------- | ------- | ------- | ------- |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+
+
+***
+
+# 3. Eventual Connectivity Strategies
+## Flutter
+### Pantalla x
+### Pantalla x
+### Pantalla x
+### Pantalla x
+## Kotlin 
+### Pantalla x
+### Pantalla x
+### Pantalla x
+### Pantalla x
+
+***
+
+# 4. Local storage strategies
+
+***
+
+# 4. Multi-threading strategies
+
+
+***
+
+# 4. Caching strategy
+
+***
+
+# 5. Ethics Video
