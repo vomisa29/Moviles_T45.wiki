@@ -1,13 +1,14 @@
 # 1. Implemented Features
-| Feature | View | Description | Characteristics | Platform |
+| Feature | View | Description | Characteristics | Platform | 
 | -------- | ------- | ------- | ------- | ------- | 
-| User autenthication | Login | Allows the user to login. | User Authentication | Flutter and Kotlin |  
-| Nearby events | Main Page | Show nearby events based on user location. | Context-aware feature (sort based on user location) / Uses phone sensors (GPS) | Flutter and Kotlin |
-| User profile tab (GET) | Profile page | Allows the user to consult its information (username, sports, rating, bio, booked events and posted events) | This feature directly connects to the backend to retrieve information about the logged user | Kotlin |
-| User Registration  | SIgnup/Create Account | Allows user to create a user with email and password and then to create the account with username, prefered sports and description to then register it all in the database  | User Registration connected to Firebase | Kotlin |
-| Sign out | Profile | Allow the user to signout of the account the are signed in | This feature eliminites the stack of preview vies so that the person can not go back in by pressing the back button | Kotlin |
-| Edit Profile | Edit profile |  Allows the user to edit the profile, things such as username, sports, description and profile picture can be changed|  It updates instantly the changes the user made in firebase so that is always up to date and it locally storages the user profile picture so ti can load faster |  Kotlin|
-|  |  |  |  |  |
+| User autenthication | Login | Allows the user to login. | User Authentication | Flutter and Kotlin | 
+| Nearby events | Main Page | Show nearby events based on user location. | Context-aware feature (sort based on user location) / Uses phone sensors (GPS) | Flutter and Kotlin | 
+| User profile tab (GET) | Profile page | Allows the user to consult its information (username, sports, rating, bio, booked events and posted events) | This feature directly connects to the backend to retrieve information about the logged user | Kotlin | 
+| User Registration | Signup/Create Account | Allows user to create a user with email and password and then to create the account with username, prefered sports and description to then register it all in the database | User Registration connected to Firebase | Kotlin | 
+| Sign out | Profile | Allow the user to signout of the account they are signed in | This feature eliminates the stack of preview views so that the person can not go back in by pressing the back button | Kotlin | 
+| Edit Profile | Edit profile | Allows the user to edit the profile, things such as username, sports, description and profile picture can be changed| It updates instantly the changes the user made in firebase so that is always up to date and it locally storages the user profile picture so ti can load faster | Kotlin| | Event Search and Recommendation | Search Tab | Shows a list of recommended events based on the user's favorite sports, and a general list of all upcoming events. | Context-aware feature (recommendations) / Offline capability (Firestore's cache) / Scalable (paginated event loading). | Kotlin | 
+| Event Detail View | Event Detail Dialog | Allows the user to see detailed information about a specific event by clicking on it from any list (Main Page or Search). | Modular and reusable component (dialog) that retrieves specific event data from the backend by its ID. | Kotlin |
+| Event Listing & Search | Search Tab | Displays a paginated list of all upcoming events and includes a search bar to filter them by name. | Scalable (loads events in pages to save memory and data) / Supports local search for instant results / Works offline with cached data. | Kotlin |
 |  |  |  |  |  |
 
 ***
@@ -33,7 +34,12 @@
 ## Kotlin 
 ### Pantalla x
 ### Pantalla x
-### Pantalla x
+### Search Tab
+
+![Imagen de WhatsApp 2025-10-30 a las 23 59 12_d73a83e7](https://github.com/user-attachments/assets/a64fe365-5abf-4406-a322-1c53bd6df496)
+
+Firestore's built-in caching mechanism to provide offline capabilities. This is an automatic, cache-first strategy where:1.Online: Event data fetched from Firestore is automatically stored in a local cache on the device.2.Offline: If the device loses connectivity, the app transparently serves the data from this local cache, ensuring the user can still view previously loaded events.
+
 ### Pantalla x
 
 ***
