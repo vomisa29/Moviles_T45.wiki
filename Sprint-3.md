@@ -16,7 +16,7 @@
 # 2. Business Questions
 | Business Question | Type | Rationale | View | By |
 | -------- | ------- | ------- | ------- | ------- |
-|  |  |  |  |  |
+| What are the most booked events? | 2 | Give the user information about the [booked] state of an event to help it make a choice. | SearchTab | Juan Camilo Ibáñez |
 |  |  |  |  |  |
 |  |  |  |  |  |
 |  |  |  |  |  |
