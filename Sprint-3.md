@@ -62,10 +62,15 @@ Sport Link's search feature implements multi-threading using Kotlin Coroutines i
 
 ### Flutter
 
+
+
 ***
 
 # 4. Caching strategy
 
+### Flutter
+
+In Flutter, caching strategies included the use of the flutter_cache_manager and cached_network_image packages. The CacheManager was utilized in the Create Event ViewModel to maintain a cache of the current forms. This ensures that if an event is not created immediately, the data is preserved for future submission. The CachedNetworkImage package was employed in the View Profile ViewModel to cache the user's profile image. Additionally, Firestore caching was enabled by setting persistence to on; however, despite this caching mechanism, Firestore’s synchronization behavior still results in slow query performance.
 ***
 
 # 5. Ethics Video
