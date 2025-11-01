@@ -10,6 +10,7 @@
 | Event Detail View | Event Detail Dialog | Allows the user to see detailed information about a specific event by clicking on it from any list (Main Page or Search). | Modular and reusable component (dialog) that retrieves specific event data from the backend by its ID. | Kotlin and Flutter |
 | Event Listing & Search | Search Tab | Displays a paginated list of all upcoming events and includes a search bar to filter them by name. | Scalable (loads events in pages to save memory and data) / Supports local search for instant results / Works offline with cached data. | Kotlin |
 | Create a new Event | Create Event View  | Allows the user to create a new event with title, description, Sport, Skill level, Venue, Max participants, start and end time.  | Connected to Firestore for queries, does multiple logic checks before creating a new event. Has a cache for saving form data. | Flutter |
+| Reserve an Event | Event Detail Slider | Allows the user to create a reservation to event or cancel it.  | Connected to Firestore for queries. Has a reactive view to changes | Flutter |
 
 ***
 
