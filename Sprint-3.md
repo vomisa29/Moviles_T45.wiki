@@ -103,7 +103,7 @@ Firestore's built-in caching mechanism to provide offline capabilities. This is 
 <img width="540" height="1200" alt="image" src="https://github.com/user-attachments/assets/52fb3de9-b21b-4566-963b-6b782711bb10" />
 
 
-We created a utility class whose only job is to handle image files. When saveProfileImage is called, it takes the Bitmap (from the gallery), compresses it to 75% quality as a JPEG, and saves it. This significantly reduces the file size, managing the app's total storage footprint. The function saves the file using the user's ID as the name (e.g., [userId].jpg). When the user selects a new photo, the saveProfileImage function automatically overwrites the old file. This ensures you are only ever storing one image per user, preventing junk files from building up. The loadProfileImage function looks for that specific [userId].jpg file and decodes it back into a Bitmap to be displayed.
+We created a utility class whose only job is to handle image files. When saveProfileImage is called, it takes the Bitmap (from the gallery), compresses it to 75% quality as a JPEG, and saves it, managing the app's total storage footprint. The function saves the file using the user's ID as the name. When the user selects a new photo, the saveProfileImage function automatically overwrites the old file. This ensures you are only ever storing one image per user, preventing junk files from building up. The loadProfileImage function looks for that specific userId.jpg file and decodes it back into a Bitmap to be displayed.
 
 ### Flutter 
 
