@@ -69,7 +69,12 @@ While there is no connection, the user can read event details but cannot make a 
 If there's no connection the app doesnt allow the user to login or to register. If they try a pop up appears and stops them.
 
 ## Kotlin 
-### Pantalla x
+### Create Account
+
+<img  alt="image" src="https://github.com/user-attachments/assets/ea8ed8d4-de9b-4ee6-97c1-c7e057392f77" />
+
+When creating an account if the internet fails or if the phone is offline, the app still lets you go in to the main page but the format is temporarly saved so that as soon as the device gets connection again the new account format is uploaded to firebase.
+
 ### Pantalla x
 ### Search Tab
 
