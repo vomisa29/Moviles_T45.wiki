@@ -9,7 +9,7 @@
 | Edit Profile | Edit profile | Allows the user to edit the profile, things such as username, sports, description and profile picture can be changed| It updates instantly the changes the user made in firebase so that is always up to date and it locally storages the user profile picture so ti can load faster | Kotlin and Flutter | | Event Search and Recommendation | Search Tab | Shows a list of recommended events based on the user's favorite sports, and a general list of all upcoming events. | Context-aware feature (recommendations) / Offline capability (Firestore's cache) / Scalable (paginated event loading). | Kotlin | 
 | Event Detail View | Event Detail Dialog | Allows the user to see detailed information about a specific event by clicking on it from any list (Main Page or Search). | Modular and reusable component (dialog) that retrieves specific event data from the backend by its ID. | Kotlin and Flutter |
 | Event Listing & Search | Search Tab | Displays a paginated list of all upcoming events and includes a search bar to filter them by name. | Scalable (loads events in pages to save memory and data) / Supports local search for instant results / Works offline with cached data. | Kotlin |
-|  |  |  |  |  |
+| Create a new Event | Create Event View  | Allows the user to create a new event with title, description, Sport, Skill level, Venue, Max participants, start and end time.  | Connected to Firestore for queries, does multiple logic checks before creating a new event.  | Flutter |
 
 ***
 
