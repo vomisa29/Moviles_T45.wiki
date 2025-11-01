@@ -9,8 +9,8 @@
 | Edit Profile | Edit profile | Allows the user to edit the profile, things such as username, sports, description and profile picture can be changed| It updates instantly the changes the user made in firebase so that is always up to date and it locally storages the user profile picture so ti can load faster | Kotlin and Flutter | | Event Search and Recommendation | Search Tab | Shows a list of recommended events based on the user's favorite sports, and a general list of all upcoming events. | Context-aware feature (recommendations) / Offline capability (Firestore's cache) / Scalable (paginated event loading). | Kotlin | 
 | Event Detail View | Event Detail Dialog | Allows the user to see detailed information about a specific event by clicking on it from any list (Main Page or Search). | Modular and reusable component (dialog) that retrieves specific event data from the backend by its ID. | Kotlin and Flutter |
 | Event Listing & Search | Search Tab | Displays a paginated list of all upcoming events and includes a search bar to filter them by name. | Scalable (loads events in pages to save memory and data) / Supports local search for instant results / Works offline with cached data. | Kotlin |
-| Create a new Event | Create Event View  | Allows the user to create a new event with title, description, Sport, Skill level, Venue, Max participants, start and end time.  | Connected to Firestore for queries, does multiple logic checks before creating a new event. Has a cache for saving form data. | Flutter |
-| Reserve an Event | Event Detail Slider | Allows the user to create a reservation to event or cancel it.  | Connected to Firestore for queries. Has a reactive view to changes | Flutter |
+| Create a new Event | Create Event View  | Allows the user to create a new event with title, description, Sport, Skill level, Venue, Max participants, start and end time.  | Connected to Firestore for queries, does multiple logic checks before creating a new event. Has a cache for saving form data. | Flutter and Kotlin |
+| Reserve an Event | Event Detail Slider | Allows the user to create a reservation to event or cancel it.  | Connected to Firestore for queries. Has a reactive view to changes | Flutter and Kotlin|
 
 ***
 
@@ -126,6 +126,10 @@ In Flutter, multithreading strategies primarily relied on the use of Futures and
 ***
 
 # 4. Caching strategy
+### Kotlin
+Our image caching strategy is based on the integration of Glide, a widely adopted and powerful image loading and caching library for Android. This choice was made because Glide provides a robust, out-of-the-box solution that eliminates the need for manual cache management. Glide implements a multi-level caching system, combining a fast in-memory cache for instant access to recently viewed images and a persistent disk cache that minimizes redundant network requests across application sessions. This architecture significantly improves performance and reduces data consumption.
+
+Additionally, Glide is lifecycle-aware, meaning it automatically manages image loading based on the UI component’s state. This prevents memory leaks, optimizes resource usage, and ensures consistent performance even under heavy workloads. Overall, this strategy enables us to deliver a smooth and responsive user experience with minimal boilerplate code, making Glide an efficient and reliable solution for image caching within our application.
 
 ### Flutter
 
