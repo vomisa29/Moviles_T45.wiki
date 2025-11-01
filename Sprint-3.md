@@ -15,13 +15,13 @@
 ***
 
 # 2. Business Questions
-| Business Question | Type | Rationale | View | By |
-| -------- | ------- | ------- | ------- | ------- |
-| What are the most booked events? | 2 | Give the user information about the [booked] state of an event to help it make a choice. | SearchTab | Juan Camilo Ibáñez |
-| Which are the most requested sports in a given area? | 4 | This information may be useful to event planners and other third-parties like government agents to promote events people will be interested in. | NA | Juan Camilo Beltran. |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
+| **Business Question** | **Type** | **Rationale** | **By** |
+|------------------------|-----------|----------------|---------|
+| What are the most booked events? | Type 2 | Give the user information about the booked state of an event to help them make a choice. | Juan Camilo Ibáñez |
+| Which are the most requested sports in a given area? | Type 4 | Useful for event planners and third parties (e.g., government agents) to promote popular activities. | Juan Camilo Beltrán |
+| When does the user usually train (morning, afternoon, evening)? | Type 2 | To send reminders and recommendations at optimal times. | Juan David Valencia |
+| Do users prefer viewing events on the map or through the event list? | Type 3  | To decide which interface view is more effective. | Lucía Castillo |
+| Which sports are most likely to attract players with a pro skill level? | Type 2 | Give the user information about sports with higher skilled player engagement. | Pablo Méndez |
 
 
 ***
@@ -94,8 +94,19 @@ Firestore's built-in caching mechanism to provide offline capabilities. This is 
 <br>2.Offline: If the device loses connectivity, the app transparently serves the data from this local cache, ensuring the user can still view previously loaded events.<br>
 * This functionality is capped to a max of 25 displayed events to keep the memory of running out and displaying the information faster on offline contexts.
 
-### Pantalla x
+### Main (Map View)
 
+![Imagen de WhatsApp 2025-11-01 a las 02 04 32_17e1cc8c](https://github.com/user-attachments/assets/482c9f23-e9b3-4a88-847c-40b8f7af8c97)
+![Imagen de WhatsApp 2025-11-01 a las 02 04 32_182576e3](https://github.com/user-attachments/assets/835332c1-fb86-4675-bdd5-f12c29da3ba5)
+![Imagen de WhatsApp 2025-11-01 a las 02 04 31_268df884](https://github.com/user-attachments/assets/fa55e42e-306c-46f8-b89c-8a41c4ecd626)
+
+The first strategy centers around the EventRepository, which manages both online and offline data access. When the device is connected to the internet, the repository retrieves the latest events from the network, caches them locally, and returns a Success result. If the device is offline, it retrieves the most recently cached data instead, marking the result as Stale. This approach allows the app to remain functional even without an active connection, maintaining user access to previously loaded information.
+
+The MainViewModel processes these results and distinguishes between fresh and stale data. When stale data is received, it is treated as a valid state rather than an error and passed to the MainFragment within a MainUiState.Stale object. This ensures that the user interface can display relevant data while transparently indicating that the information may not be up to date.
+
+In the MainFragment, the app enhances user experience by combining functionality with clear feedback. Cached events are displayed on the map, avoiding empty screens or errors, and a Snackbar informs the user that they are viewing “offline data.” The Snackbar also includes a “Retry” button, allowing users to manually refresh once connectivity is restored.
+
+Finally, to improve performance and resource efficiency, the app includes logic within enableMyLocation() to prevent unnecessary reloads. It checks whether data already exists in the ViewModel before making any new network requests. This avoids redundant API calls during actions like screen rotations, saving bandwidth and battery while ensuring a faster, smoother experience.
 ***
 
 # 4. Local storage strategies
@@ -137,3 +148,4 @@ In Flutter, caching strategies included the use of the flutter_cache_manager and
 ***
 
 # 5. Ethics Video
+https://uniandes-my.sharepoint.com/:v:/r/personal/jc_beltrang1_uniandes_edu_co/Documents/V%C3%ADdeos/Clipchamp/Proyecto%20de%20v%C3%ADdeo%201/Exports/Ethic%20video%20S3%201.mp4?csf=1&web=1&e=CPJgk0
