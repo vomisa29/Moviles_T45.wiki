@@ -52,6 +52,10 @@ Firestore's built-in caching mechanism to provide offline capabilities. This is 
 
 # 4. Local storage strategies
 
+### Flutter 
+
+No local storage strategies were implemented for flutter. 
+
 ***
 
 # 4. Multi-threading strategies
