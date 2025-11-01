@@ -95,6 +95,8 @@ Sport Link's search feature implements multi-threading using Kotlin Coroutines i
 
 ### Flutter
 
+In Flutter, multithreading strategies primarily relied on the use of Futures and Streams. All database queries utilized asynchronous Futures to await responses from Firestore. Specifically, a Future with a handler was implemented in the Profile View to allow users to view certain profile details while their upcoming and posted events were still loading, a process that involves multiple queries and can take additional time. Additionally, three Streams were implemented: one to listen for authentication state changes, another to monitor connectivity changes, and a third to track position updates in the Map View.
+
 
 
 ***
