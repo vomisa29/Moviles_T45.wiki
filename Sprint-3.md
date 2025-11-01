@@ -17,11 +17,11 @@
 # 2. Business Questions
 | **Business Question** | **Type** | **Rationale** | **By** |
 |------------------------|-----------|----------------|---------|
-| What are the most booked events? | Type 2 | Give the user information about the booked state of an event to help them make a choice. | Juan Camilo Ibáñez |
-| Which are the most requested sports in a given area? | Type 4 | Useful for event planners and third parties (e.g., government agents) to promote popular activities. | Juan Camilo Beltrán |
-| When does the user usually train (morning, afternoon, evening)? | Type 2 | To send reminders and recommendations at optimal times. | Juan David Valencia |
-| Do users prefer viewing events on the map or through the event list? | Type 3  | To decide which interface view is more effective. | Lucía Castillo |
-| Which sports are most likely to attract players with a pro skill level? | Type 2 | Give the user information about sports with higher skilled player engagement. | Pablo Méndez |
+| What are the most booked events? | 2 | Give the user information about the booked state of an event to help them make a choice. | Juan Camilo Ibáñez |
+| Which are the most requested sports in a given area? | 4 | Useful for event planners and third parties (e.g., government agents) to promote popular activities. | Juan Camilo Beltrán |
+| When does the user usually train (morning, afternoon, evening)? | 2 | To send reminders and recommendations at optimal times. | Juan David Valencia |
+| Do users prefer viewing events on the map or through the event list? | 3  | To decide which interface view is more effective. | Lucía Castillo |
+| Which sports are most likely to attract players with a pro skill level? | 2 | Give the user information about sports with higher skilled player engagement. | Pablo Méndez |
 
 
 ***
