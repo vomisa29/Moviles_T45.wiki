@@ -61,7 +61,12 @@ If the user lost connection while already in the Update Profile view, the button
 ### Event Detail 
 <img width="408" height="876" alt="image" src="https://github.com/user-attachments/assets/1c01c562-9fca-40c6-8e22-25cf5b6d45d3" />
 
-While there is no connection, the user can read event details but cannot make a reservation. 
+While there is no connection, the user can read event details but cannot make a reservation.
+
+### Login and Register
+![Imagen de WhatsApp 2025-11-01 a las 03 13 46_8d45bc9f](https://github.com/user-attachments/assets/fe7765f3-fd99-428d-97cd-a8b66de7b67f)
+
+If there's no connection the app doesnt allow the user to login or to register. If they try a pop up appears and stops them.
 
 ## Kotlin 
 ### Pantalla x
