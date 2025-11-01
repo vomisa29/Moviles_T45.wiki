@@ -148,4 +148,4 @@ In Flutter, caching strategies included the use of the flutter_cache_manager and
 ***
 
 # 5. Ethics Video
-https://uniandes-my.sharepoint.com/:v:/r/personal/jc_beltrang1_uniandes_edu_co/Documents/V%C3%ADdeos/Clipchamp/Proyecto%20de%20v%C3%ADdeo%201/Exports/Ethic%20video%20S3%201.mp4?csf=1&web=1&e=CPJgk0
+https://uniandes-my.sharepoint.com/:v:/g/personal/jc_beltrang1_uniandes_edu_co/Eb3pqw_e0wNPk0CvbNoc1fwBPNuXWrQzuUbUDvg5ns4i-Q?e=Zh76Pp
