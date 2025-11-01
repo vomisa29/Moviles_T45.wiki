@@ -78,7 +78,13 @@ If there's no connection the app doesnt allow the user to login or to register. 
 
 When creating an account if the internet fails or if the phone is offline, the app still lets you go in to the main page but the format is temporarly saved so that as soon as the device gets connection again the new account format is uploaded to firebase.
 
-### Pantalla x
+### Edit Profile
+
+<img  alt="image" src="https://github.com/user-attachments/assets/979a59bf-9120-42e7-be07-c7f3e0f14f6d" />
+
+After editing profile, similar to the creat account functioning, it is stored until the device has connection again to update de respective firebase collection with the changes.
+
+
 ### Search Tab
 
 ![Imagen de WhatsApp 2025-10-30 a las 23 59 12_d73a83e7](https://github.com/user-attachments/assets/a64fe365-5abf-4406-a322-1c53bd6df496)
