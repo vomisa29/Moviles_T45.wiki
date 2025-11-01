@@ -53,7 +53,8 @@ A cache allows for the input in the forms to be saved, however it wasn't conveni
 View profile is accessible while offline, only as a read view. Once again, it isn't convenient to allow the user to update their profile while offline, so the option to update is disabled. 
 
 ### Update Profile 
-<img width="407" height="849" alt="image" src="https://github.com/user-attachments/assets/bd520c22-53b6-4f77-a533-cb40c1619786" />
+<img width="406" height="829" alt="image" src="https://github.com/user-attachments/assets/fba09e8a-63b4-486d-8b82-9575839ec48f" />
+
 
 If the user lost connection while already in the Update Profile view, the button to update profile is disabled until they regain connectivity. 
 
