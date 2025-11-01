@@ -29,11 +29,39 @@
 # 3. Eventual Connectivity Strategies
 ## Flutter
 ### Main View 
+<img width="408" height="911" alt="image" src="https://github.com/user-attachments/assets/52b3f69e-3f0b-495d-bbfa-6c848bb41c22" />
+
+While offline, a small banner is shown at the top of the screen indicating to the user there is no internet connection. Independently of the view selected in Main View, this banner is always shown.
+
+<img width="410" height="905" alt="image" src="https://github.com/user-attachments/assets/d39cc298-e3e4-4f69-8374-c83c8d7df4af" />
+
+When an internet connection is established, a top snack-bar is shown to inform the user they are back online. 
+
 ### Map View
+<img width="408" height="911" alt="image" src="https://github.com/user-attachments/assets/5f7a4b64-d78d-43dc-bfca-6feb2faeff3b" />
+
+Unfortunately, the Google Maps SDK for android does not offer any offline functionalities in Flutter, therefore it must be disabled to stop any errors from happening, like the location not being able to initialize. 
+
 ### Create Event 
+<img width="409" height="893" alt="image" src="https://github.com/user-attachments/assets/772c94ea-9a4b-4744-a3f7-86a2411d5d89" />
+
+A cache allows for the input in the forms to be saved, however it wasn't convenient to allow the user to create an event without connection, therefore this option is disabled when there is no connection. 
+
 ### View Profile 
+<img width="409" height="886" alt="image" src="https://github.com/user-attachments/assets/6e84329f-d9b5-467b-bce5-0f43cfde26a7" />
+
+View profile is accessible while offline, only as a read view. Once again, it isn't convenient to allow the user to update their profile while offline, so the option to update is disabled. 
+
 ### Update Profile 
+<img width="407" height="849" alt="image" src="https://github.com/user-attachments/assets/bd520c22-53b6-4f77-a533-cb40c1619786" />
+
+If the user lost connection while already in the Update Profile view, the button to update profile is disabled until they regain connectivity. 
+
 ### Event Detail 
+<img width="408" height="876" alt="image" src="https://github.com/user-attachments/assets/1c01c562-9fca-40c6-8e22-25cf5b6d45d3" />
+
+While there is no connection, the user can read event details but cannot make a reservation. 
+
 ## Kotlin 
 ### Pantalla x
 ### Pantalla x
