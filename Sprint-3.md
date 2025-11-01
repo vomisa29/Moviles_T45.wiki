@@ -73,6 +73,9 @@ If there's no connection the app doesnt allow the user to login or to register. 
 
 <img  alt="image" src="https://github.com/user-attachments/assets/ea8ed8d4-de9b-4ee6-97c1-c7e057392f77" />
 
+<img  alt="image" src="https://github.com/user-attachments/assets/63e7edf6-a5ad-4ae0-b67c-0f16d8792997" />
+
+
 When creating an account if the internet fails or if the phone is offline, the app still lets you go in to the main page but the format is temporarly saved so that as soon as the device gets connection again the new account format is uploaded to firebase.
 
 ### Pantalla x
