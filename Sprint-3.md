@@ -17,7 +17,7 @@
 | Business Question | Type | Rationale | View | By |
 | -------- | ------- | ------- | ------- | ------- |
 | What are the most booked events? | 2 | Give the user information about the [booked] state of an event to help it make a choice. | SearchTab | Juan Camilo Ibáñez |
-|  |  |  |  |  |
+| Which are the most requested sports in a given area? | 4 | This information may be useful to event planners and other third-parties like government agents to promote events people will be interested in. | NA | Juan Camilo Beltran. |
 |  |  |  |  |  |
 |  |  |  |  |  |
 |  |  |  |  |  |
