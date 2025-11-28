@@ -58,6 +58,7 @@ In Flutter, multithreading strategies primarily relied on the use of Futures and
 ***
 
 # 7. Caching strategy
+
 ## Kotlin
 Our image caching strategy is based on the integration of Glide, a widely adopted and powerful image loading and caching library for Android. This choice was made because Glide provides a robust, out-of-the-box solution that eliminates the need for manual cache management. Glide implements a multi-level caching system, combining a fast in-memory cache for instant access to recently viewed images and a persistent disk cache that minimizes redundant network requests across application sessions. This architecture significantly improves performance and reduces data consumption.
 
@@ -70,6 +71,10 @@ In Flutter, caching strategies included the use of the flutter_cache_manager and
 ***
 
 # 8. Micro-optimization strategies
+
+## Kotlin
+
+## Flutter
 
 ***
 
