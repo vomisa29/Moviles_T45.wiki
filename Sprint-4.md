@@ -15,7 +15,7 @@
 |------------------------|-----------|----------------|---------|
 | What is my current level of activity in the community? | 2 | Provide the user with a quick, at-a-glance summary of their engagement (events they've created vs. events they've joined) to give them a sense of their contribution and participation.| Juan Camilo Ibáñez |
 |  |  |  | Juan Camilo Beltrán |
-|  |  |  | Juan David Valencia |
+| What is the amount of events created for each sport? | 3 | Provide the developers guidance in which sport is the one that the popeple are focusing more to create events so that strategies can be created to also improve  the experience in the other sports | Juan David Valencia |
 |  |  |  | Lucía Castillo |
 |  |  |  | Pablo Méndez |
 
