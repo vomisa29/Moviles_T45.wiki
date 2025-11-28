@@ -128,6 +128,8 @@ Athlo isn’t just about finding a game—it’s about creating a connected comm
 > Helps users find games that match their ability, ensuring balanced and enjoyable experiences.
 * What is my average rating given by other players?
 > Allows users to view the feedback others have provided on their profile, helping them understand their reputation and reliability within the community.
+* What is my current level of activity in the community?
+> Provide the user with a quick, at-a-glance summary of their engagement (events they've created vs. events they've joined) to give them a sense of their contribution and participation.
 
 ## Type 3<br>
 * What is the least used feature?<br>
