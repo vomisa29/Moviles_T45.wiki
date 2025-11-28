@@ -89,12 +89,12 @@ In Flutter, caching strategies included the use of the flutter_cache_manager and
 ## Kotlin
 
 ### Microoptimization: Resource Compression at the Source (Resource Compression)
-**Pre-microoptimization (saving image at 100%**
+**Pre-microoptimization (saving image at 100%)**
 
 <img width="916" height="462" alt="image" src="https://github.com/user-attachments/assets/018cddb8-255f-44a6-b9da-bbc031fb3d7a" />
 
 
-**With Microoptimization saving image at 75%**
+**With Microoptimization (saving image at 75%)**
 <img width="916" height="462" alt="image" src="https://github.com/user-attachments/assets/4932cad8-2f4d-4225-9f19-c11da2306aa5" />
 
 When saving the image, we use bitmap.compress(Bitmap.CompressFormat.JPEG, 75, ...) instead of saving it at 100% quality or in PNG format. Significantly reduces the file size on disk (micro-optimization of storage) and speeds up read/write operations
