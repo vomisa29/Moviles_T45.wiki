@@ -159,7 +159,7 @@ In our initial implementation, new SimpleDateFormat objects were instantiated ev
 
 **Profiler Analysis (Before)**
 
-<img width="1103" height="502" alt="Captura de pantalla 2025-11-27 214904" src="https://github.com/user-attachments/assets/ee3ef906-4d3b-4eaf-8f4d-c5ae86ac344b" />
+<img alt="Captura de pantalla 2025-11-27 214904" src="https://github.com/user-attachments/assets/ee3ef906-4d3b-4eaf-8f4d-c5ae86ac344b" />
 
 The profiler shows the SimpleDateFormat constructor being called within the execution block of the LiveData observer. This indicates repeated object creation and subsequent garbage collection.
 
