@@ -1,6 +1,23 @@
-| Mini-Sprints | Page |
-| -------- | ------- |
-| MS1 | [[S4MS1]]  |
-| MS2 | [[S4MS2]]    |
-| MS3 | [[S4MS3]]    |
-| MS4 | [[S4MS4]]    |
+# 1. Implemented Features
+| Feature | View | Description | Characteristics | Platform | 
+| -------- | ------- | ------- | ------- | ------- | 
+||||||
+||||||
+||||||
+||||||
+
+***
+
+# 2. Business Questions
+| **Business Question** | **Type** | **Rationale** | **By** |
+|------------------------|-----------|----------------|---------|
+|  | 2 |  | Juan Camilo Ibáñez |
+|  |  |  | Juan Camilo Beltrán |
+|  |  |  | Juan David Valencia |
+|  |  |  | Lucía Castillo |
+|  |  |  | Pablo Méndez |
+
+
+***
+
+# 3. Eventual Connectivity Strategies
