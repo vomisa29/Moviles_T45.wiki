@@ -1,8 +1,10 @@
 # 1. Implemented Features
 | Feature | View | Description | Characteristics | Platform | 
 | -------- | ------- | ------- | ------- | ------- | 
-|View Created Events by user| Profile|The user can now visualize the events that the user has created| This feature is viewed in the section of posted events where it's shown the name and the sport of the event| Kotlin|
-|Edit Created Events| EditEvent (new view)| The user can edit the name, description and sport of the events created that are in the profile | In this case to avoid problems between user and the usage of the edition tool, tha user cannot edit the time of the event or the amount of people|Kotlin|
+|View Created Events by user| Profile|The user can now visualize the events that the user has created| This feature is viewed in the section of posted events where it's shown the name and the sport of the event| Kotlin| 
+|Edit Created Events| EditEvent (new view)| The user can edit the name, description and sport of the events created that are in the profile | In this case to avoid problems between user and the usage of the edition tool, tha user cannot edit the time of the event or the amount of people|Kotlin| 
+|View Booked Event Details| BookedEventDetail (new view)| The user can tap on an "upcoming" event from their profile to see its full details on a dedicated screen.| This view shows comprehensive information, including location, participant count, description, and provides the option to cancel the reservation. It fetches data from both the "events" and "venues" collections.| Kotlin|
+|Cancel Booking| BookedEventDetail | The user can cancel their reservation for an event directly from the event's detail screen.| When a user cancels, the booking document is deleted, and the booked counter on the event document is atomically decremented, freeing up a spot for other users in real-time.| Kotlin| 
 ||||||
 ||||||
 
@@ -39,8 +41,13 @@
 <img width="360" height="800" alt="image" src="https://github.com/user-attachments/assets/9475f629-d800-40d8-86e3-f7b9d87fca0e" />
 
 
-
  If the internet fails or if the phone is offline, the app still lets you go in to the profile page after updating and event but the format is temporarly saved so that as soon as the device gets connection again the udated event is updated in firebase.
+
+###  Search Tab
+
+![Screenshot_20251127_203714_KotlinApp](https://github.com/user-attachments/assets/486c343e-c449-4d94-b7b0-45ea157472b7)
+
+Usage of toasts that describe connection errors. This is related to a caching strategy implemented in the same view where it beggins consulting Internet, then cache, and finally brings up the error and doesn't show the "All Events" section.
 
 ## Flutter
 
@@ -88,7 +95,7 @@ In Flutter, caching strategies included the use of the flutter_cache_manager and
 
 ## Kotlin
 
-### Microoptimization: Resource Compression at the Source (Resource Compression)
+### Microoptimization #1: Resource Compression at the Source (Resource Compression)
 **Pre-microoptimization (saving image at 100%)**
 
 <img width="621" height="46" alt="image" src="https://github.com/user-attachments/assets/efdc6af9-7854-4aa8-863d-34f9fc09874e" />
@@ -104,6 +111,69 @@ In Flutter, caching strategies included the use of the flutter_cache_manager and
 
 When saving the image, we use bitmap.compress(Bitmap.CompressFormat.JPEG, 75, ...) instead of saving it at 100% quality or in PNG format. Significantly reduces the file size on disk (micro-optimization of storage) and speeds up read/write operations
 
+### Micro-optimization #2: Avoiding Frequent findViewById Calls (BookedEventDetailFragment)
+
+**Justification**
+
+The findViewById() method, while functional, introduces a performance overhead as it traverses the view hierarchy at runtime to locate a specific view. Calling this method multiple times, especially in a complex layout, can delay the rendering of the UI.
+The modern and recommended approach is to use View Binding. This feature generates a binding class for each XML layout file. This class contains direct references to all views that have an ID, providing two main benefits:
+•Performance: It eliminates the runtime cost of traversing the view hierarchy, as the references are resolved at compile time.
+•Null and Type Safety: It prevents NullPointerException errors from invalid view IDs and ensures type safety, as the properties in the binding class have the correct view types.
+
+**Before Optimization**
+
+Initially, the BookedEventDetailFragment retrieved each view reference individually using findViewById() within the onViewCreated() lifecycle method.
+
+<img alt="Captura de pantalla 2025-11-27 212344" src="https://github.com/user-attachments/assets/4ff1ce2c-e8bf-4955-837c-8fcca76b0d80" />
+
+**Profiler Analysis (Before)**
+
+<img alt="Captura de pantalla 2025-11-27 213615" src="https://github.com/user-attachments/assets/757a4c8e-cb06-4155-97af-1ff69540ca4c" />
+
+
+The profiler trace for onViewCreated shows multiple calls to findViewById(), each contributing to the fragment's setup time. While each call is fast, their cumulative effect is measurable.
+
+**After Optimization**
+
+We refactored the fragment to use the auto-generated FragmentBookedEventDetailBinding class. This removes all findViewById calls and provides direct, safe access to the views.
+
+<img alt="Captura de pantalla 2025-11-27 213848" src="https://github.com/user-attachments/assets/bd168c12-81c5-43c6-9554-608d2b5a08d1" />
+
+
+**Profiler Analysis (After)**
+
+<img alt="Captura de pantalla 2025-11-27 214114" src="https://github.com/user-attachments/assets/b37b775d-7c11-4555-8911-c05028194df5" />
+
+The new profiler trace for onViewCreated shows the complete absence of findViewById() calls. The fragment setup is now more efficient, as all view references are accessed directly. This also implicitly implements optimization #12 (proper lifecycle usage) by nullifying the binding reference in onDestroyView(), preventing memory leaks.
+
+### Micro-optimization #3: Avoiding Unnecessary Object Creation (BookedEventDetailFragment)
+
+**Justification**
+Creating new objects, especially within frequently called methods or loops, puts pressure on the Garbage Collector (GC). While modern GCs are highly efficient, excessive object churn can still lead to short pauses or "stutters" in the UI. The SimpleDateFormat class is a prime example of a relatively heavy object to instantiate. Creating it repeatedly inside a LiveData observer—which can be triggered multiple times—is inefficient.
+
+**Before Optimization**
+
+In our initial implementation, new SimpleDateFormat objects were instantiated every time the eventDetails LiveData emitted a new value.
+
+<img alt="Captura de pantalla 2025-11-27 214620" src="https://github.com/user-attachments/assets/dccb9ae7-b692-4f93-b4a2-24ea0772f0ee" />
+
+**Profiler Analysis (Before)**
+
+<img width="1103" height="502" alt="Captura de pantalla 2025-11-27 214904" src="https://github.com/user-attachments/assets/ee3ef906-4d3b-4eaf-8f4d-c5ae86ac344b" />
+
+The profiler shows the SimpleDateFormat constructor being called within the execution block of the LiveData observer. This indicates repeated object creation and subsequent garbage collection.
+
+**After Optimization**
+
+We moved the instantiation of the SimpleDateFormat objects to be class-level properties. This ensures they are created only once when the fragment is initialized and are then reused for all subsequent data updates.
+
+<img alt="Captura de pantalla 2025-11-27 215025" src="https://github.com/user-attachments/assets/dcd61adf-97cf-449f-906b-d0522204deb5" />
+
+**Profiler Analysis (After)**
+
+<img alt="Captura de pantalla 2025-11-27 215159" src="https://github.com/user-attachments/assets/bbd58b02-09d7-4d5a-a224-3fd170be2a88" />
+
+The profiler trace now shows that the SimpleDateFormat constructors are no longer called from within the observer block. The execution is cleaner and generates less memory "garbage," leading to a more efficient update cycle and reduced load on the Garbage Collector.
 
 ## Flutter
 
