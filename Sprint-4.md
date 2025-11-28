@@ -45,7 +45,7 @@
 
 ###  Search Tab
 
-![Screenshot_20251127_203714_KotlinApp](https://github.com/user-attachments/assets/486c343e-c449-4d94-b7b0-45ea157472b7)
+<img width="360" height="800" alt="image" src=https://github.com/user-attachments/assets/486c343e-c449-4d94-b7b0-45ea157472b7 />
 
 Usage of toasts that describe connection errors. This is related to a caching strategy implemented in the same view where it beggins consulting Internet, then cache, and finally brings up the error and doesn't show the "All Events" section.
 
@@ -66,6 +66,8 @@ Usage of toasts that describe connection errors. This is related to a caching st
 # 6. Multi-threading strategies
 
 ## Kotlin
+
+Main-Safe Repositories strategy: we first make sure we understand the architecture, and then we implement the code so that the ViewModel never has to worry about which thread to use; instead, we ensure that the Repository is always safe to call from the main thread. For Posted Events (read), we wrap the call to the EventServiceAdapter inside withContext(Dispatchers.IO) in getPostedEvents, allowing the ViewModel to trigger the operation on the main thread while we perform all network and data processing on the IO dispatcher. For Edit Event (write), we apply the same pattern in updateEvent, keeping UI actions on the main thread while the actual update runs in the background. We do this for three reasons: (1) to maintain clear separation of concernsour ViewModel focuses on presentation while our Repository handles thread management because it knows the data source is slow; (2) to prevent UI jank by moving JSON parsing, network overhead, and object mapping off the main thread; and (3) to ensure scalability—if we later add caching, local databases, or heavier processing, we can expand the Repository without changing the ViewModel.
 
 
 
