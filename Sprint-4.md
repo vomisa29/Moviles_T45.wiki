@@ -2,7 +2,7 @@
 | Feature | View | Description | Characteristics | Platform | 
 | -------- | ------- | ------- | ------- | ------- | 
 |View Created Events by user| Profile|The user can now visualize the events that the user has created| This feature is viewed in the section of posted events where it's shown the name and the sport of the event| Kotlin|
-||||||
+|Edir Created Events| EditEvent (new view)| The user can edit the name, description and sport of the events created that are in the profile | In this case to avoid problems between user and the usage of the edition tool, tha user cannot edit the time of the event or the amount of people|Kotlin|
 ||||||
 ||||||
 
