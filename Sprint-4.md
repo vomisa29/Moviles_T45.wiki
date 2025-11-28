@@ -30,11 +30,13 @@
 
 ###  Edit Posted Events
 
-<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/342965c8-68ee-4c29-94f1-65150dadcc3a" />
+<img width="360" height="800" alt="image" src="https://github.com/user-attachments/assets/342965c8-68ee-4c29-94f1-65150dadcc3a" />
 
-<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/120dbbfc-c50b-49e1-b915-5fa5900a2c35" />
+<img width="360" height="800" alt="image" src="https://github.com/user-attachments/assets/120dbbfc-c50b-49e1-b915-5fa5900a2c35" />
 
-<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/e3832ea9-e21b-4fa2-8714-414ad8d833de" />
+<img width="360" height="800" alt="image" src="https://github.com/user-attachments/assets/e3832ea9-e21b-4fa2-8714-414ad8d833de" />
+
+<img width="360" height="800" alt="image" src="https://github.com/user-attachments/assets/9475f629-d800-40d8-86e3-f7b9d87fca0e" />
 
 
 
