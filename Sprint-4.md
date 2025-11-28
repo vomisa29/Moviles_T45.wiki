@@ -1,7 +1,7 @@
 # 1. Implemented Features
 | Feature | View | Description | Characteristics | Platform | 
 | -------- | ------- | ------- | ------- | ------- | 
-|View Created Events by user| Profile|The user can now visualize the events that the user has created| This feature is viewd in the section of posted events where it's shown the name and the sport of the event| Kotlin|
+|View Created Events by user| Profile|The user can now visualize the events that the user has created| This feature is viewed in the section of posted events where it's shown the name and the sport of the event| Kotlin|
 ||||||
 ||||||
 ||||||
