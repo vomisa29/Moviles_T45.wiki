@@ -13,7 +13,7 @@
 # 2. Business Questions
 | **Business Question** | **Type** | **Rationale** | **By** |
 |------------------------|-----------|----------------|---------|
-|  | 2 |  | Juan Camilo Ibáñez |
+| What is my current level of activity in the community? | 2 | Provide the user with a quick, at-a-glance summary of their engagement (events they've created vs. events they've joined) to give them a sense of their contribution and participation.| Juan Camilo Ibáñez |
 |  |  |  | Juan Camilo Beltrán |
 |  |  |  | Juan David Valencia |
 |  |  |  | Lucía Castillo |
@@ -57,11 +57,9 @@ Usage of toasts that describe connection errors. This is related to a caching st
 
 ## Kotlin
 
-We created a utility class whose only job is to handle image files. When saveProfileImage is called, it takes the Bitmap (from the gallery), compresses it to 75% quality as a JPEG, and saves it, managing the app's total storage footprint. The function saves the file using the user's ID as the name. When the user selects a new photo, the saveProfileImage function automatically overwrites the old file. This ensures you are only ever storing one image per user, preventing junk files from building up. The loadProfileImage function looks for that specific userId.jpg file and decodes it back into a Bitmap to be displayed.
 
 ## Flutter
 
-No local storage strategies were implemented for flutter. 
 
 ***
 
@@ -69,11 +67,10 @@ No local storage strategies were implemented for flutter.
 
 ## Kotlin
 
-Sport Link's search feature implements multi-threading using Kotlin Coroutines integrated with the Android Architecture Components. When the user navigates to the search screen, a request to fetch events is launched within the viewModelScope. This automatically moves the time-consuming network operation off the main UI thread, preventing the interface from freezing. The suspend function in our EventServiceAdapter then uses await() from the firebase-firestore-ktx library to asynchronously query the database without blocking any threads. Once the data is retrieved, LiveData safely posts the results back to the main thread, where the UI is updated to display the list of events. This ensures a responsive user experience by handling all data fetching and processing in the background.
+
 
 ## Flutter
 
-In Flutter, multithreading strategies primarily relied on the use of Futures and Streams. All database queries utilized asynchronous Futures to await responses from Firestore. Specifically, a Future with a handler was implemented in the Profile View to allow users to view certain profile details while their upcoming and posted events were still loading, a process that involves multiple queries and can take additional time. Additionally, three Streams were implemented: one to listen for authentication state changes, another to monitor connectivity changes, and a third to track position updates in the Map View.
 
 
 ***
@@ -81,13 +78,17 @@ In Flutter, multithreading strategies primarily relied on the use of Futures and
 # 7. Caching strategy
 
 ## Kotlin
-Our image caching strategy is based on the integration of Glide, a widely adopted and powerful image loading and caching library for Android. This choice was made because Glide provides a robust, out-of-the-box solution that eliminates the need for manual cache management. Glide implements a multi-level caching system, combining a fast in-memory cache for instant access to recently viewed images and a persistent disk cache that minimizes redundant network requests across application sessions. This architecture significantly improves performance and reduces data consumption.
 
-Additionally, Glide is lifecycle-aware, meaning it automatically manages image loading based on the UI component’s state. This prevents memory leaks, optimizes resource usage, and ensures consistent performance even under heavy workloads. Overall, this strategy enables us to deliver a smooth and responsive user experience with minimal boilerplate code, making Glide an efficient and reliable solution for image caching within our application.
+To improve the user experience and app resilience, a caching strategy was implemented for the Profile screen. Previously, the app relied on active network requests to fetch the user's "Posted Events" and "Upcoming Events" every time the screen was opened.
+We have now integrated a "cache-first" data loading mechanism using Room, a local database library. When the user navigates to their profile, the app now performs the following steps: 
+* Instant UI Population
+* Background Data Sync
+* UI Refresh
+<br>
+This implementation provides a significant performance boost, creates a much smoother user experience by removing wait times, and enables key offline functionality, allowing users to view their personal event schedules even without an internet connection.
 
 ## Flutter
 
-In Flutter, caching strategies included the use of the flutter_cache_manager and cached_network_image packages. The CacheManager was utilized in the Create Event ViewModel to maintain a cache of the current forms. This ensures that if an event is not created immediately, the data is preserved for future submission. The CachedNetworkImage package was employed in the View Profile ViewModel to cache the user's profile image. Additionally, Firestore caching was enabled by setting persistence to on; however, despite this caching mechanism, Firestore’s synchronization behavior still results in slow query performance.
 
 ***
 
