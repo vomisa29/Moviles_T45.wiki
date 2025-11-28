@@ -28,6 +28,18 @@
 
 ## Kotlin
 
+###  Edit Posted Events
+
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/342965c8-68ee-4c29-94f1-65150dadcc3a" />
+
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/120dbbfc-c50b-49e1-b915-5fa5900a2c35" />
+
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/e3832ea9-e21b-4fa2-8714-414ad8d833de" />
+
+
+
+ If the internet fails or if the phone is offline, the app still lets you go in to the profile page after updating and event but the format is temporarly saved so that as soon as the device gets connection again the udated event is updated in firebase.
+
 ## Flutter
 
 ***
