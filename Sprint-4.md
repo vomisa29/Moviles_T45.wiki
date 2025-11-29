@@ -25,7 +25,7 @@
 | **Business Question** | **Type** | **Rationale** | **By** | Sprint |
 |------------------------|-----------|----------------|---------|---------|
 | How long does it take to log into the app? | 1 | It helps identify potential issues in the Login process. | Pablo M | 2 |
-| How many users book at least an event monthly? | 1 | It measures usage frequency and engagement. Pure telemetry, internal monitoring. | Event Detail (Reserve button) | Lucia Castillo | 2 |
+| How many users book at least an event monthly? | 1 | It measures usage frequency and engagement. Pure telemetry, internal monitoring. | Lucia Castillo | 2 |
 | What is my average rating given by other players? | 2 | It helps the user see and evaluate its impact on booked and/or assisted matches. It is also a metric to define if a user should be punished. | Juan C. Ibáñez |2 |
 | How long does it take to Sign up into the app? | 1 | It helps to identify problems during the registration process | Juan David Valencia | 2 |
 | What is the daily average of petitions done to the app? | 1 | This allows developers to measure how much activity the app is getting and see usage trends | Juan Camilo Beltran | 2 |
