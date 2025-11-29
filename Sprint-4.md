@@ -142,6 +142,7 @@ The implementation works as follows:
 
 ## Flutter
 
+No local storage strategies where implemented for flutter. 
 
 ***
 
