@@ -44,6 +44,20 @@
 ***
 
 # 3. Value Proposition of the app
+###Sport Link – Empowering Athletes to Achieve More
+
+Sport Link is designed to put athletes at the center of their sports journey. From discovering new events and tracking personal performance to connecting with like-minded players and accessing tailored resources, Sport Link transforms how athletes engage with group sports, making every experience more rewarding and efficient.
+
+What Athletes Gain:
+* Seamless Event Discovery: Find and join sports events that match your sport, skill level, and schedule with real-time availability and personalized recommendations, so you never miss an opportunity to play.​
+
+* Community & Connection: Connect with other athletes, build your sports network, and foster lasting relationships social sharing.
+
+* Personalized Experience: Customize your profile, showcase achievements, and earn badges that highlight your skills and dedication, building your reputation within the sports community.​
+
+* Motivation: Stay inspired by connecting with teammates, sharing achievements, and participating in community challenges. 
+
+Sport Link is more than just an event finder—it’s your personal sports companion, designed to help you discover, grow, and connect, making every aspect of your athletic life easier, more engaging, and more fulfilling.
 
 ***
 
