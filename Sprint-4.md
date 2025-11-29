@@ -37,7 +37,7 @@
 | What is my current level of activity in the community? | 2 | Provide the user with a quick, at-a-glance summary of their engagement (events they've created vs. events they've joined) to give them a sense of their contribution and participation.| Juan Camilo Ibáñez | 4 |
 |  |  |  | Juan Camilo Beltrán | 4 |
 | What is the amount of events created for each sport? | 3 | Provide the developers guidance in which sport is the one that the popeple are focusing more to create events so that strategies can be created to also improve  the experience in the other sports | Juan David Valencia | 4 |
-|  |  |  | Lucía Castillo | 4 |
+| Which are the top 5 venues with the highest number of events during the week? | 4 | This question aims to extract insights from the available data to understand venue performance and event distribution. The information can help the business identify high-performing venues, optimize resource allocation, and uncover opportunities for strategic or commercial decision-making. | Lucía Castillo | 4 |
 |  |  |  | Pablo Méndez | 4 |
 
 
