@@ -24,11 +24,11 @@
 # 2. Business Questions
 | **Business Question** | **Type** | **Rationale** | **By** | Sprint |
 |------------------------|-----------|----------------|---------|---------|
-| How long does it take to log into the app? | 1 | It helps identify potential issues in the Login process. | Login | Pablo M | 2 |
+| How long does it take to log into the app? | 1 | It helps identify potential issues in the Login process. | Pablo M | 2 |
 | How many users book at least an event monthly? | 1 | It measures usage frequency and engagement. Pure telemetry, internal monitoring. | Event Detail (Reserve button) | Lucia Castillo | 2 |
-| What is my average rating given by other players? | 2 | It helps the user see and evaluate its impact on booked and/or assisted matches. It is also a metric to define if a user should be punished. | Profile | Juan C. Ibáñez |2 |
-| How long does it take to Sign up into the app? | 1 | It helps to identify problems during the registration process  | Signup | Juan David Valencia | 2 |
-| What is the daily average of petitions done to the app? | 1 | This allows developers to measure how much activity the app is getting and see usage trends | Login, Register, Main View | Juan Camilo Beltran | 2 |
+| What is my average rating given by other players? | 2 | It helps the user see and evaluate its impact on booked and/or assisted matches. It is also a metric to define if a user should be punished. | Juan C. Ibáñez |2 |
+| How long does it take to Sign up into the app? | 1 | It helps to identify problems during the registration process | Juan David Valencia | 2 |
+| What is the daily average of petitions done to the app? | 1 | This allows developers to measure how much activity the app is getting and see usage trends | Juan Camilo Beltran | 2 |
 | What are the most booked events? | 2 | Give the user information about the booked state of an event to help them make a choice. | Juan Camilo Ibáñez | 3 |
 | Which are the most requested sports in a given area? | 4 | Useful for event planners and third parties (e.g., government agents) to promote popular activities. | Juan Camilo Beltrán | 3 |
 | When does the user usually train (morning, afternoon, evening)? | 2 | To send reminders and recommendations at optimal times. | Juan David Valencia | 3 |
