@@ -1,31 +1,3 @@
-## 1. Implemented Features
-Overview of core app features (authentication, profiles, event creation, search, reservations, favorites, edits).
-
-## 2. Business Questions
-Table of analytics questions (Types 1–4) with rationales and sprint mapping.
-
-## 3. Value Proposition
-Sport Link’s mission and main user benefits (event discovery, community, personalization, motivation).
-
-## 4. Connectivity Strategies
-Kotlin and Flutter online/offline behaviors and fallback mechanisms.
-
-## 5. Local Storage Strategies
-Kotlin hybrid caching model for favorites; Flutter (none implemented).
-
-## 6. Multithreading Strategies
-Kotlin main-safe repository model; Flutter async logic with Futures and Streams.
-
-## 7. Caching Strategies
-Kotlin cache-first profile loading; Flutter cache manager, image caching, and Firestore persistence.
-
-## 8. Micro-optimizations
-Kotlin optimizations (resource compression, ViewBinding, object reuse); Flutter (none).
-
-## 9. Ethics Video
-Link to the ethics presentation.
-
-
 
 # 1. Implemented Features
 | Feature | View | Description | Characteristics | Platform |Sprint| 
