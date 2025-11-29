@@ -32,7 +32,7 @@
 | What are the most booked events? | 2 | Give the user information about the booked state of an event to help them make a choice. | Juan Camilo Ibáñez | 3 |
 | Which are the most requested sports in a given area? | 4 | Useful for event planners and third parties (e.g., government agents) to promote popular activities. | Juan Camilo Beltrán | 3 |
 | When does the user usually train (morning, afternoon, evening)? | 2 | To send reminders and recommendations at optimal times. | Juan David Valencia | 3 |
-| Do users prefer viewing events on the map or through the event list? | 3  | To decide which interface view is more effective. | Lucía Castillo | 3 |
+|Which view is more used for exploring events — the map view or the event list? | 3  | To decide which interface view is more effective. | Lucía Castillo | 3 |
 | Which sports are most likely to attract players with a pro skill level? | 2 | Give the user information about sports with higher skilled player engagement. | Pablo Méndez | 3 |
 | What is my current level of activity in the community? | 2 | Provide the user with a quick, at-a-glance summary of their engagement (events they've created vs. events they've joined) to give them a sense of their contribution and participation.| Juan Camilo Ibáñez | 4 |
 |  |  |  | Juan Camilo Beltrán | 4 |
