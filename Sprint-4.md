@@ -180,6 +180,11 @@ This implementation provides a significant performance boost, creates a much smo
 
 ## Flutter
 
+In Flutter, the app incorporated several caching strategies to improve performance and reduce unnecessary network operations. Two key packages were used for this purpose: flutter_cache_manager and cached_network_image. The CacheManager was integrated into the Create Event ViewModel to temporarily store the state of the event creation form. This approach ensures that if the user pauses or navigates away before completing the event, the partially entered data remains available, allowing them to resume the process later without losing progress.
+
+The CachedNetworkImage package was used within the View Profile ViewModel to locally cache the user’s profile picture. Instead of downloading the image every time the profile screen loads, the cached version is retrieved immediately, which significantly improves loading speed and reduces data consumption.
+
+Additionally, Firestore’s local caching was activated by enabling persistence. This allows Firestore to store recently accessed documents on the device, making them available even without an active internet connection. Despite this, Firestore’s cache does not fully eliminate the latency caused by its synchronization model, meaning that queries can still exhibit slow performance when syncing with the backend.
 
 ***
 
