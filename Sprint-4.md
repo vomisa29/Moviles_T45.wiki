@@ -38,7 +38,7 @@
 | Which venues have the highest cancellation or no-show rates? | 4 | This may show venues that are innaccesible in one way or another. | Juan Camilo Beltrán | 4 |
 | What is the amount of events created for each sport? | 3 | Provide the developers guidance in which sport is the one that the popeple are focusing more to create events so that strategies can be created to also improve  the experience in the other sports | Juan David Valencia | 4 |
 | Which are the top 5 venues with the highest number of events during the week? | 4 | This question aims to extract insights from the available data to understand venue performance and event distribution. The information can help the business identify high-performing venues, optimize resource allocation, and uncover opportunities for strategic or commercial decision-making. | Lucía Castillo | 4 |
-|  |  |  | Pablo Méndez | 4 |
+| What is the rating of event organizers/sites? | 2 | This allows the user to make more informed decitions regardin the matches that they wanna attend. | Pablo Méndez | 4 |
 
 
 ***
@@ -275,6 +275,19 @@ We moved the instantiation of the SimpleDateFormat objects to be class-level pro
 The profiler trace now shows that the SimpleDateFormat constructors are no longer called from within the observer block. The execution is cleaner and generates less memory "garbage," leading to a more efficient update cycle and reduced load on the Garbage Collector.
 
 ## Flutter
+### Micro-optimization #1: Avoiding Unnecessary Object Creation (InputFormatter)
+<img width="571" height="608" alt="image" src="https://github.com/user-attachments/assets/7cb9e5c2-c7e0-4c19-9cfb-6f682d50aa97" />
+
+In the file event_search.dart there is an InputFormatter object that is created every time the main widget is built. To minimize this creation of an object that doesnt change the micro-optimization aplied is to simply create the object outside the main body of the widget. This way it doesnt result in unnecesary CPU usage.
+
+<img width="845" height="642" alt="image" src="https://github.com/user-attachments/assets/a482a1c1-b3dc-48de-8344-51da8ebac462" />
+
+<br><br>
+
+### Micro-optimization #2: LAbeling several wirgets with the keyword cost
+<img width="737" height="779" alt="image" src="https://github.com/user-attachments/assets/fc10521c-17f5-4933-82b6-f6e8511763ab" />
+
+This micro-optimization helps reduce the complexity of the widget tree by specifing which widgets are constant. This allows the compiler to not waste any extra resorces, be it memory or CPU calculatin this widgets. By itself is not a big deal but when we deal with complex widgets it could make a big difference.
 
 ***
 
