@@ -17,7 +17,6 @@
 |View Booked Event Details| BookedEventDetail (new view)| The user can tap on an "upcoming" event from their profile to see its full details on a dedicated screen.| This view shows comprehensive information, including location, participant count, description, and provides the option to cancel the reservation. It fetches data from both the "events" and "venues" collections.|Flutter and Kotlin | 4 |
 |Cancel Booking| BookedEventDetail | The user can cancel their reservation for an event directly from the event's detail screen.| When a user cancels, the booking document is deleted, and the booked counter on the event document is atomically decremented, freeing up a spot for other users in real-time.| Flutter and Kotlin| 4 |
 |Favorite Events| Events List | Allows users to mark specific events as favorites so they can easily access them later. Enhances user engagement by letting users personalize their event experience.|Users can add or remove events from their favorites list, and favorited events are visually highlighted. All saved events appear in a dedicated “Favorites” section, with favorites stored persistently|Kotlin| 4 |
-||||||
 
 ***
 
