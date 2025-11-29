@@ -281,6 +281,13 @@ The profiler trace now shows that the SimpleDateFormat constructors are no longe
 In the file event_search.dart there is an InputFormatter object that is created every time the main widget is built. To minimize this creation of an object that doesnt change the micro-optimization aplied is to simply create the object outside the main body of the widget. This way it doesnt result in unnecesary CPU usage.
 
 <img width="845" height="642" alt="image" src="https://github.com/user-attachments/assets/a482a1c1-b3dc-48de-8344-51da8ebac462" />
+<br>
+Before:
+<img width="1233" height="629" alt="image" src="https://github.com/user-attachments/assets/2467dcb0-d804-44c8-9f3a-d10274b08a41" />
+<br>
+After:
+<img width="1015" height="716" alt="image" src="https://github.com/user-attachments/assets/176a34f9-7185-435e-9be8-7f35d2e73814" />
+
 
 <br><br>
 
