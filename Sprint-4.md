@@ -272,3 +272,4 @@ The profiler trace now shows that the SimpleDateFormat constructors are no longe
 ***
 
 # 9. Ethics Video
+https://uniandes-my.sharepoint.com/:v:/g/personal/d_castillop_uniandes_edu_co/IQDRDBIi5uAkTYXk0aNs70oiARca2ZdvkaXflf029maE24Y?e=Tmn4ff
