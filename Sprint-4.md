@@ -16,7 +16,7 @@
 |Edit Created Events| EditEvent (new view)| The user can edit the name, description and sport of the events created that are in the profile | In this case to avoid problems between user and the usage of the edition tool, tha user cannot edit the time of the event or the amount of people|Kotlin| 4 |
 |View Booked Event Details| BookedEventDetail (new view)| The user can tap on an "upcoming" event from their profile to see its full details on a dedicated screen.| This view shows comprehensive information, including location, participant count, description, and provides the option to cancel the reservation. It fetches data from both the "events" and "venues" collections.| Kotlin | 4 |
 |Cancel Booking| BookedEventDetail | The user can cancel their reservation for an event directly from the event's detail screen.| When a user cancels, the booking document is deleted, and the booked counter on the event document is atomically decremented, freeing up a spot for other users in real-time.| Kotlin| 4 |
-||||||
+|Favorite Events|Allows users to mark specific events as favorites so they can easily access them later. Enhances user engagement by letting users personalize their event experience.|Users can add or remove events from their favorites list, and favorited events are visually highlighted. All saved events appear in a dedicated “Favorites” section, with favorites stored persistently|Kotlin| 4 |
 ||||||
 
 ***
@@ -91,7 +91,19 @@ Usage of toasts that describe connection errors. This is related to a caching st
 # 5. Local storage strategies
 
 ## Kotlin
+In this sprint, we implemented a hybrid local storage strategy (storing event IDs along with a partial cache of event data) in the client-side data layer of the application, specifically in the module responsible for managing user favorites. This strategy was chosen because it offers a balance between lightweight storage and fast access to frequently viewed content.
 
+The goal of this approach is to improve performance and user experience. By maintaining a partial cache (such as the event name, date, and thumbnail), the application can display favorite events instantly without waiting for new network requests. At the same time, storing only essential data helps reduce storage usage and avoids duplicating the entire event dataset on the device.
+
+The implementation works as follows:
+
+* When a user marks an event as a favorite, the application stores its ID and a subset of its relevant fields in local storage.
+
+* When the application starts or the favorites view is opened, the application loads this partial cache immediately to render the user interface quickly.
+
+* In the background, the application checks for updated event information on the server. If changes are detected, the cached data is updated to ensure accuracy.
+
+* This hybrid model guarantees fast load times, efficient use of local storage, and up-to-date event information, providing a smooth and responsive user experience.
 
 ## Flutter
 
