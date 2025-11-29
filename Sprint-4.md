@@ -85,6 +85,42 @@ Usage of toasts that describe connection errors. This is related to a caching st
 
 ## Flutter
 
+For most views, if no connectivity is detected, the view shows cached data (if that view shows any data) and stops the user to make any transactions to the database with appropiate messages informing the user there is no internet connection. 
+
+### Login 
+
+<img width="410" height="908" alt="image" src="https://github.com/user-attachments/assets/02cfebee-69f7-41a0-b086-3015e2edd6bb" />
+
+### Register 
+
+<img width="407" height="915" alt="image" src="https://github.com/user-attachments/assets/49d27728-f128-4b80-89fd-2d6075c7520b" />
+
+### Map View
+
+<img width="407" height="906" alt="image" src="https://github.com/user-attachments/assets/a61a1e8d-8deb-47ca-ab23-5d38451dd601" />
+
+### Create Event View 
+
+<img width="407" height="906" alt="image" src="https://github.com/user-attachments/assets/c193604f-343f-4a41-862b-b617148b5647" />
+
+### User Profile View
+
+<img width="413" height="904" alt="image" src="https://github.com/user-attachments/assets/06c78b7f-f72b-4aa6-9bf5-89a027796412" />
+
+### Edit Profile 
+
+<img width="401" height="908" alt="image" src="https://github.com/user-attachments/assets/aa7b4c2d-e8b9-470a-93ab-f2f3716e47f5" />
+
+### Event Detail 
+
+<img width="409" height="910" alt="image" src="https://github.com/user-attachments/assets/dae9fb0f-52d7-4306-a53a-24c6250a9ec6" />
+
+### Edit Event 
+
+<img width="406" height="908" alt="image" src="https://github.com/user-attachments/assets/9def7379-b896-482d-bd96-0c275a3a5497" />
+
+
+
 ***
 
 # 5. Local storage strategies
