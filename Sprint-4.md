@@ -44,7 +44,7 @@
 ***
 
 # 3. Value Proposition of the app
-###Sport Link – Empowering Athletes to Achieve More
+### Sport Link – Empowering Athletes to Achieve More
 
 Sport Link is designed to put athletes at the center of their sports journey. From discovering new events and tracking personal performance to connecting with like-minded players and accessing tailored resources, Sport Link transforms how athletes engage with group sports, making every experience more rewarding and efficient.
 
