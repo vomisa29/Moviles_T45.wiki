@@ -1,23 +1,44 @@
 # 1. Implemented Features
-| Feature | View | Description | Characteristics | Platform | 
-| -------- | ------- | ------- | ------- | ------- | 
-|View Created Events by user| Profile|The user can now visualize the events that the user has created| This feature is viewed in the section of posted events where it's shown the name and the sport of the event| Kotlin| 
-|Edit Created Events| EditEvent (new view)| The user can edit the name, description and sport of the events created that are in the profile | In this case to avoid problems between user and the usage of the edition tool, tha user cannot edit the time of the event or the amount of people|Kotlin| 
-|View Booked Event Details| BookedEventDetail (new view)| The user can tap on an "upcoming" event from their profile to see its full details on a dedicated screen.| This view shows comprehensive information, including location, participant count, description, and provides the option to cancel the reservation. It fetches data from both the "events" and "venues" collections.| Kotlin|
-|Cancel Booking| BookedEventDetail | The user can cancel their reservation for an event directly from the event's detail screen.| When a user cancels, the booking document is deleted, and the booked counter on the event document is atomically decremented, freeing up a spot for other users in real-time.| Kotlin| 
+| Feature | View | Description | Characteristics | Platform |Sprint| 
+| -------- | ------- | ------- | ------- | ------- | ------- | 
+| User autenthication | Login | Allows the user to login. | User Authentication | Flutter and Kotlin | 2 |
+| Nearby events | Main Page | Show nearby events based on user location. | Context-aware feature (sort based on user location) / Uses phone sensors (GPS) | Flutter and Kotlin | 2 |
+| User profile tab (GET) | Profile page | Allows the user to consult its information (username, sports, rating, bio, booked events and posted events) | This feature directly connects to the backend to retrieve information about the logged user | Kotlin and Flutter | 2 |
+| User Registration | Signup/Create Account | Allows user to create a user with email and password and then to create the account with username, prefered sports and description to then register it all in the database | User Registration connected to Firebase | Kotlin and Flutter | 2 |
+| Sign out | Profile | Allow the user to signout of the account they are signed in | This feature eliminates the stack of preview views so that the person can not go back in by pressing the back button | Kotlin and Flutter | 2 |
+| Edit Profile | Edit profile | Allows the user to edit the profile, things such as username, sports, description and profile picture can be changed| It updates instantly the changes the user made in firebase so that is always up to date and it locally storages the user profile picture so ti can load faster | Kotlin and Flutter | 3 |
+| Event Search and Recommendation | Search Tab | Shows a list of recommended events based on the user's favorite sports, and a general list of all upcoming events. | Context-aware feature (recommendations) / Offline capability (Firestore's cache) / Scalable (paginated event loading). | Kotlin | 3 |
+| Event Detail View | Event Detail Dialog | Allows the user to see detailed information about a specific event by clicking on it from any list (Main Page or Search). | Modular and reusable component (dialog) that retrieves specific event data from the backend by its ID. | Kotlin and Flutter | 3 |
+| Event Listing & Search | Search Tab | Displays a paginated list of all upcoming events and includes a search bar to filter them by name. | Scalable (loads events in pages to save memory and data) / Supports local search for instant results / Works offline with cached data. | Kotlin | 3 |
+| Create a new Event | Create Event View  | Allows the user to create a new event with title, description, Sport, Skill level, Venue, Max participants, start and end time.  | Connected to Firestore for queries, does multiple logic checks before creating a new event. Has a cache for saving form data. | Flutter and Kotlin | 3 |
+| Reserve an Event | Event Detail Slider | Allows the user to create a reservation to event or cancel it.  | Connected to Firestore for queries. Has a reactive view to changes | Flutter and Kotlin| 3 |
+|View Created Events by user| Profile|The user can now visualize the events that the user has created| This feature is viewed in the section of posted events where it's shown the name and the sport of the event| Kotlin| 4 |
+|Edit Created Events| EditEvent (new view)| The user can edit the name, description and sport of the events created that are in the profile | In this case to avoid problems between user and the usage of the edition tool, tha user cannot edit the time of the event or the amount of people|Kotlin| 4 |
+|View Booked Event Details| BookedEventDetail (new view)| The user can tap on an "upcoming" event from their profile to see its full details on a dedicated screen.| This view shows comprehensive information, including location, participant count, description, and provides the option to cancel the reservation. It fetches data from both the "events" and "venues" collections.| Kotlin | 4 |
+|Cancel Booking| BookedEventDetail | The user can cancel their reservation for an event directly from the event's detail screen.| When a user cancels, the booking document is deleted, and the booked counter on the event document is atomically decremented, freeing up a spot for other users in real-time.| Kotlin| 4 |
 ||||||
 ||||||
 
 ***
 
 # 2. Business Questions
-| **Business Question** | **Type** | **Rationale** | **By** |
-|------------------------|-----------|----------------|---------|
-| What is my current level of activity in the community? | 2 | Provide the user with a quick, at-a-glance summary of their engagement (events they've created vs. events they've joined) to give them a sense of their contribution and participation.| Juan Camilo Ibáñez |
-|  |  |  | Juan Camilo Beltrán |
-| What is the amount of events created for each sport? | 3 | Provide the developers guidance in which sport is the one that the popeple are focusing more to create events so that strategies can be created to also improve  the experience in the other sports | Juan David Valencia |
-|  |  |  | Lucía Castillo |
-|  |  |  | Pablo Méndez |
+| **Business Question** | **Type** | **Rationale** | **By** | Sprint |
+|------------------------|-----------|----------------|---------|---------|
+| How long does it take to log into the app? | 1 | It helps identify potential issues in the Login process. | Login | Pablo M | 2 |
+| How many users book at least an event monthly? | 1 | It measures usage frequency and engagement. Pure telemetry, internal monitoring. | Event Detail (Reserve button) | Lucia Castillo | 2 |
+| What is my average rating given by other players? | 2 | It helps the user see and evaluate its impact on booked and/or assisted matches. It is also a metric to define if a user should be punished. | Profile | Juan C. Ibáñez |2 |
+| How long does it take to Sign up into the app? | 1 | It helps to identify problems during the registration process  | Signup | Juan David Valencia | 2 |
+| What is the daily average of petitions done to the app? | 1 | This allows developers to measure how much activity the app is getting and see usage trends | Login, Register, Main View | Juan Camilo Beltran | 2 |
+| What are the most booked events? | 2 | Give the user information about the booked state of an event to help them make a choice. | Juan Camilo Ibáñez | 3 |
+| Which are the most requested sports in a given area? | 4 | Useful for event planners and third parties (e.g., government agents) to promote popular activities. | Juan Camilo Beltrán | 3 |
+| When does the user usually train (morning, afternoon, evening)? | 2 | To send reminders and recommendations at optimal times. | Juan David Valencia | 3 |
+| Do users prefer viewing events on the map or through the event list? | 3  | To decide which interface view is more effective. | Lucía Castillo | 3 |
+| Which sports are most likely to attract players with a pro skill level? | 2 | Give the user information about sports with higher skilled player engagement. | Pablo Méndez | 3 |
+| What is my current level of activity in the community? | 2 | Provide the user with a quick, at-a-glance summary of their engagement (events they've created vs. events they've joined) to give them a sense of their contribution and participation.| Juan Camilo Ibáñez | 4 |
+|  |  |  | Juan Camilo Beltrán | 4 |
+| What is the amount of events created for each sport? | 3 | Provide the developers guidance in which sport is the one that the popeple are focusing more to create events so that strategies can be created to also improve  the experience in the other sports | Juan David Valencia | 4 |
+|  |  |  | Lucía Castillo | 4 |
+|  |  |  | Pablo Méndez | 4 |
 
 
 ***
